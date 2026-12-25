@@ -1,8 +1,10 @@
 # 可调节的生物刷新 / Adjustable Mob Spawning
 
+<p align="center"><img src="assets/adjustablemobspawning/icon.png" alt="可调节的生物刷新 / Adjustable Mob Spawning 模组肖像" width="180"></p>
+
 **Mod ID：** `adjustablemobspawning`  
 **作者：** deng-bo-tao  
-**版本：** 1.2.0  
+**版本：** 1.2.1  
 **协议：** MIT  
 **创建：** 2026-12-25  
 **GitHub：** https://github.com/deng-bo-tao/AdjustableMobSpawning
@@ -17,10 +19,10 @@
 
 | 平台 | 文件（`release/`） | 测试环境 |
 |---|---|---|
-| Fabric 1.21.1 | `adjustablemobspawning-fabric-1.21.1-1.2.0.jar` | Fabric Loader 0.16.9；Minecraft 1.21.1 |
-| Fabric 1.20.1 | `adjustablemobspawning-fabric-1.20.1-1.2.0.jar` | Fabric Loader 0.16.9；Minecraft 1.20.1 |
-| NeoForge 1.21.1 | `adjustablemobspawning-neoforge-1.21.1-1.2.0.jar` | NeoForge 21.1.268；Minecraft 1.21.1 |
-| NeoForge 1.20.1 | `adjustablemobspawning-neoforge-1.20.1-1.2.0.jar` | NeoForge 47.1.106（FML 47.2.2）；Minecraft 1.20.1 |
+| Fabric 1.21.1 | `adjustablemobspawning-fabric-1.21.1-1.2.1.jar` | Fabric Loader 0.16.9；Minecraft 1.21.1 |
+| Fabric 1.20.1 | `adjustablemobspawning-fabric-1.20.1-1.2.1.jar` | Fabric Loader 0.16.9；Minecraft 1.20.1 |
+| NeoForge 1.21.1 | `adjustablemobspawning-neoforge-1.21.1-1.2.1.jar` | NeoForge 21.1.268；Minecraft 1.21.1 |
+| NeoForge 1.20.1 | `adjustablemobspawning-neoforge-1.20.1-1.2.1.jar` | NeoForge 47.1.106（FML 47.2.2）；Minecraft 1.20.1 |
 
 四个 jar 均内置 Windows x64 原生库；其他平台会自动回退到等价 Java 实现（见“实现说明”）。
 
@@ -94,7 +96,7 @@ JSON 文件示例：
 | `nativeScaleSpawnCount(base, multiplier)` | `scale_spawn_count` | 缩放每次刷怪批次的群体数量（min/max、max cluster）；0 返回 0，正倍率至少保留 1 |
 | `nativeInRange(distanceSquared, rangeBlocks)` | `in_range` | 判断区块到玩家的距离是否在配置范围内 |
 
-`NativeBridge` 会把 jar 内的 DLL 解压到 `config/adjustablemobspawning/native/adjustable_mob_spawning_core-1.2.0.dll` 并 `System.load`；如果不在 Windows x64、DLL 缺失或加载失败，会自动使用 Java 中的等价镜像逻辑并记录原因。实测日志显示 `rustCoreLoaded=true (loaded)`。
+`NativeBridge` 会把 jar 内的 DLL 解压到 `config/adjustablemobspawning/native/adjustable_mob_spawning_core-1.2.1.dll` 并 `System.load`；如果不在 Windows x64、DLL 缺失或加载失败，会自动使用 Java 中的等价镜像逻辑并记录原因。实测日志显示 `rustCoreLoaded=true (loaded)`。
 
 ### Java 接入（Mixin）
 
@@ -153,7 +155,7 @@ cargo build --release --manifest-path rust-core\Cargo.toml
 ```powershell
 cd platforms\fabric-1.21.1   # 或 platforms\fabric-1.20.1
 gradle --no-daemon build
-# 产物：build\libs\adjustablemobspawning-fabric-<mc>-1.2.0.jar
+# 产物：build\libs\adjustablemobspawning-fabric-<mc>-1.2.1.jar
 ```
 
 Mod Menu / Fabric API 通过 Maven 作为仅编译期依赖引入，不会打进成品 jar；`fabric.mod.json` 中 Mod Menu 仅为 `recommends`。源码通过 `srcDir` 引用 `common/src/main/java` 和 `common/src/main/resources`。

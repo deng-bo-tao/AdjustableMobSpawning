@@ -1,74 +1,78 @@
-[2512月2026 19:22:17.834] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.1.106, --fml.fmlVersion, 47.2.2, --fml.mcVersion, 1.20.1, --fml.mcpVersion, 20230612.114412, nogui]
-[2512月2026 19:22:17.837] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 10 arch amd64 version 10.0
-[2512月2026 19:22:17.927] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
-[2512月2026 19:22:17.976] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/mc/_ams_nf1201_test/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2368!/ Service=ModLauncher Env=SERVER
-[2512月2026 19:22:18.076] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adjustablemobspawning-neoforge-1.20.1-1.2.0.jar" of type MOD with provider {mods folder locator at E:\mc\_ams_nf1201_test\mods}
-[2512月2026 19:22:18.161] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\core\47.2.2\core-47.2.2.jar is missing mods.toml file
-[2512月2026 19:22:18.162] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\language-java\47.2.2\language-java-47.2.2.jar is missing mods.toml file
-[2512月2026 19:22:18.164] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\language-lowcode\47.2.2\language-lowcode-47.2.2.jar is missing mods.toml file
-[2512月2026 19:22:18.166] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\language-minecraft\47.2.2\language-minecraft-47.2.2.jar is missing mods.toml file
-[2512月2026 19:22:18.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "core-47.2.2.jar" of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@70d2e40b
-[2512月2026 19:22:18.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "language-java-47.2.2.jar" of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@70d2e40b
-[2512月2026 19:22:18.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "language-lowcode-47.2.2.jar" of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@70d2e40b
-[2512月2026 19:22:18.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "language-minecraft-47.2.2.jar" of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@70d2e40b
-[2512月2026 19:22:18.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.20.1-20230612.114412-srg.jar" of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@70d2e40b
-[2512月2026 19:22:18.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forge-1.20.1-47.1.106-universal.jar" of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@70d2e40b
-[2512月2026 19:22:18.180] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "events-47.2.2.jar" of type GAMELIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.BuiltinGameLibraryLocator@1e11bc55
-[2512月2026 19:22:18.270] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[2512月2026 19:22:19.380] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by adjustablemobspawning.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
-[2512月2026 19:22:19.382] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[2512月2026 19:22:19.382] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
-[2512月2026 19:22:19.431] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
-[2512月2026 19:22:19.433] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
-[2512月2026 19:22:19.441] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
-[2512月2026 19:22:19.442] [main/INFO] [mixin/]: Selecting config adjustablemobspawning.mixins.json
-[2512月2026 19:22:19.446] [main/INFO] [mixin/]: Preparing adjustablemobspawning.mixins.json (4)
-[2512月2026 19:22:19.716] [main/INFO] [mixin/]: Prepared 4 mixins in 0.272 sec (68.0ms avg) (0ms load, 0ms transform, 0ms plugin)
-[2512月2026 19:22:21.259] [main/INFO] [mixin/]: Mixing MobMixin from adjustablemobspawning.mixins.json into net.minecraft.world.entity.Mob
-[2512月2026 19:22:21.972] [main/INFO] [mixin/]: Mixing MobCategoryMixin from adjustablemobspawning.mixins.json into net.minecraft.world.entity.MobCategory
-[2512月2026 19:22:23.295] [modloading-worker-0/INFO] [adjustablemobspawning/]: [AdjustableMobSpawning] config=E:\mc\_ams_nf1201_test\config\adjustablemobspawning.json rustCoreLoaded=true (loaded)
-[2512月2026 19:22:23.303] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: NeoForge mod loading, version 47.1.106, for MC 1.20.1 with MCP 20230612.114412
-[2512月2026 19:22:23.304] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: NeoForge v47.1.106 Initialized
-[2512月2026 19:22:24.476] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[2512月2026 19:22:24.838] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/mc/_ams_nf1201_test/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23105!/assets/.mcassetsroot' uses unexpected schema
-[2512月2026 19:22:24.838] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/mc/_ams_nf1201_test/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23105!/data/.mcassetsroot' uses unexpected schema
-[2512月2026 19:22:25.771] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
-[2512月2026 19:22:25.869] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1271 advancements
-[2512月2026 19:22:26.120] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
-[2512月2026 19:22:26.120] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
-[2512月2026 19:22:26.120] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
-[2512月2026 19:22:26.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[2512月2026 19:22:26.167] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on 127.0.0.1:25580
-[2512月2026 19:22:26.179] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
-[2512月2026 19:22:26.285] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[2512月2026 19:22:26.286] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
-[2512月2026 19:22:26.286] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[2512月2026 19:22:26.286] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
-[2512月2026 19:22:26.314] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
-[2512月2026 19:22:26.369] [Server thread/INFO] [mixin/]: Mixing ChunkMapMixin from adjustablemobspawning.mixins.json into net.minecraft.server.level.ChunkMap
-[2512月2026 19:22:26.830] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[2512月2026 19:22:28.241] [Worker-Main-17/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[2512月2026 19:22:28.242] [Worker-Main-17/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[2512月2026 19:22:28.242] [Worker-Main-17/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[2512月2026 19:22:28.331] [Worker-Main-30/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[2512月2026 19:22:28.746] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1916 ms
-[2512月2026 19:22:28.746] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (2.452s)! For help, type "help"
-[2512月2026 19:22:28.746] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting remote control listener
-[2512月2026 19:22:28.748] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener started
-[2512月2026 19:22:28.748] [Server thread/INFO] [net.minecraft.server.rcon.thread.RconThread/]: RCON running on 127.0.0.1:25680
-[2512月2026 19:22:28.757] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[2512月2026 19:22:28.781] [Server thread/INFO] [mixin/]: Mixing NaturalSpawnerMixin from adjustablemobspawning.mixins.json into net.minecraft.world.level.NaturalSpawner
-[2512月2026 19:22:29.518] [RCON Listener #1/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Client /127.0.0.1 started
-[2512月2026 19:22:29.522] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Rcon: Stopping the server]
-[2512月2026 19:22:29.522] [RCON Client /127.0.0.1 #2/INFO] [net.minecraft.server.rcon.thread.RconClient/]: Thread RCON Client /127.0.0.1 shutting down
-[2512月2026 19:22:29.557] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[2512月2026 19:22:29.557] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[2512月2026 19:22:29.557] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[2512月2026 19:22:30.135] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[2512月2026 19:22:30.696] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[2512月2026 19:22:30.697] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[2512月2026 19:22:30.707] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[2512月2026 19:22:30.707] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[2512月2026 19:22:30.707] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[2512月2026 19:22:30.707] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[2512月2026 19:22:30.714] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
+[2512月2026 19:31:12.880] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.1.106, --fml.fmlVersion, 47.2.2, --fml.mcVersion, 1.20.1, --fml.mcpVersion, 20230612.114412, nogui]
+[2512月2026 19:31:12.884] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 10 arch amd64 version 10.0
+[2512月2026 19:31:12.993] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[2512月2026 19:31:13.041] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/mc/_ams_nf1201_test/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2368!/ Service=ModLauncher Env=SERVER
+[2512月2026 19:31:13.129] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adjustablemobspawning-neoforge-1.20.1-1.2.1.jar" of type MOD with provider {mods folder locator at E:\mc\_ams_nf1201_test\mods}
+[2512月2026 19:31:13.214] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\core\47.2.2\core-47.2.2.jar is missing mods.toml file
+[2512月2026 19:31:13.217] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\language-java\47.2.2\language-java-47.2.2.jar is missing mods.toml file
+[2512月2026 19:31:13.218] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\language-lowcode\47.2.2\language-lowcode-47.2.2.jar is missing mods.toml file
+[2512月2026 19:31:13.221] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\mc\_ams_nf1201_test\libraries\net\neoforged\fancymodloader\language-minecraft\47.2.2\language-minecraft-47.2.2.jar is missing mods.toml file
+[2512月2026 19:31:13.231] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "core-47.2.2.jar" of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2555fff0
+[2512月2026 19:31:13.231] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "language-java-47.2.2.jar" of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2555fff0
+[2512月2026 19:31:13.231] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "language-lowcode-47.2.2.jar" of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2555fff0
+[2512月2026 19:31:13.231] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "language-minecraft-47.2.2.jar" of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2555fff0
+[2512月2026 19:31:13.231] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.20.1-20230612.114412-srg.jar" of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2555fff0
+[2512月2026 19:31:13.231] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forge-1.20.1-47.1.106-universal.jar" of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2555fff0
+[2512月2026 19:31:13.237] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "events-47.2.2.jar" of type GAMELIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.BuiltinGameLibraryLocator@1e11bc55
+[2512月2026 19:31:13.295] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[2512月2026 19:31:14.416] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by adjustablemobspawning.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[2512月2026 19:31:14.417] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[2512月2026 19:31:14.417] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[2512月2026 19:31:14.470] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
+[2512月2026 19:31:14.471] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[2512月2026 19:31:14.481] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[2512月2026 19:31:14.481] [main/INFO] [mixin/]: Selecting config adjustablemobspawning.mixins.json
+[2512月2026 19:31:14.485] [main/INFO] [mixin/]: Preparing adjustablemobspawning.mixins.json (4)
+[2512月2026 19:31:14.760] [main/INFO] [mixin/]: Prepared 4 mixins in 0.276 sec (69.0ms avg) (0ms load, 0ms transform, 0ms plugin)
+[2512月2026 19:31:16.465] [main/INFO] [mixin/]: Mixing MobMixin from adjustablemobspawning.mixins.json into net.minecraft.world.entity.Mob
+[2512月2026 19:31:17.288] [main/INFO] [mixin/]: Mixing MobCategoryMixin from adjustablemobspawning.mixins.json into net.minecraft.world.entity.MobCategory
+[2512月2026 19:31:19.010] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: NeoForge mod loading, version 47.1.106, for MC 1.20.1 with MCP 20230612.114412
+[2512月2026 19:31:19.012] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: NeoForge v47.1.106 Initialized
+[2512月2026 19:31:19.042] [modloading-worker-0/INFO] [adjustablemobspawning/]: [AdjustableMobSpawning] config=E:\mc\_ams_nf1201_test\config\adjustablemobspawning.json rustCoreLoaded=true (loaded)
+[2512月2026 19:31:20.158] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[2512月2026 19:31:20.203] [main/WARN] [net.minecraftforge.common.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+adjustablemobspawning (version 1.2.0 -> 1.2.1)
+Things may not work well.
+[2512月2026 19:31:20.541] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/mc/_ams_nf1201_test/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23105!/assets/.mcassetsroot' uses unexpected schema
+[2512月2026 19:31:20.542] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/mc/_ams_nf1201_test/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23105!/data/.mcassetsroot' uses unexpected schema
+[2512月2026 19:31:21.524] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
+[2512月2026 19:31:21.620] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1271 advancements
+[2512月2026 19:31:21.880] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[2512月2026 19:31:21.880] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[2512月2026 19:31:21.880] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[2512月2026 19:31:21.880] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[2512月2026 19:31:21.940] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on 127.0.0.1:25580
+[2512月2026 19:31:21.950] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[2512月2026 19:31:22.065] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[2512月2026 19:31:22.065] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[2512月2026 19:31:22.065] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[2512月2026 19:31:22.065] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[2512月2026 19:31:22.105] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[2512月2026 19:31:22.149] [Server thread/INFO] [mixin/]: Mixing ChunkMapMixin from adjustablemobspawning.mixins.json into net.minecraft.server.level.ChunkMap
+[2512月2026 19:31:22.690] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[2512月2026 19:31:24.068] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[2512月2026 19:31:24.078] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[2512月2026 19:31:24.081] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[2512月2026 19:31:24.194] [Worker-Main-14/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[2512月2026 19:31:24.691] [Worker-Main-7/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 34%
+[2512月2026 19:31:25.008] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 2319 ms
+[2512月2026 19:31:25.009] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (2.936s)! For help, type "help"
+[2512月2026 19:31:25.009] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting remote control listener
+[2512月2026 19:31:25.013] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener started
+[2512月2026 19:31:25.013] [Server thread/INFO] [net.minecraft.server.rcon.thread.RconThread/]: RCON running on 127.0.0.1:25680
+[2512月2026 19:31:25.026] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[2512月2026 19:31:25.063] [Server thread/INFO] [mixin/]: Mixing NaturalSpawnerMixin from adjustablemobspawning.mixins.json into net.minecraft.world.level.NaturalSpawner
+[2512月2026 19:31:25.467] [RCON Listener #1/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Client /127.0.0.1 started
+[2512月2026 19:31:25.470] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Rcon: Stopping the server]
+[2512月2026 19:31:25.470] [RCON Client /127.0.0.1 #2/INFO] [net.minecraft.server.rcon.thread.RconClient/]: Thread RCON Client /127.0.0.1 shutting down
+[2512月2026 19:31:25.477] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[2512月2026 19:31:25.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[2512月2026 19:31:25.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[2512月2026 19:31:26.239] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[2512月2026 19:31:27.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[2512月2026 19:31:27.009] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[2512月2026 19:31:27.019] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[2512月2026 19:31:27.020] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[2512月2026 19:31:27.020] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[2512月2026 19:31:27.020] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[2512月2026 19:31:27.029] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped

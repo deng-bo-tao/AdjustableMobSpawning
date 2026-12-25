@@ -1,5 +1,5 @@
-85964caaaa9779ff7959e1b42ea711af69a590f328a556fb94da8de67abe0076  release/adjustablemobspawning-fabric-1.20.1-1.2.0.jar
-59cd3f57fe0208e9baaf8f993be8dfd6a6d8c5715e8171ee4bbdb3db4fd76727  release/adjustablemobspawning-fabric-1.21.1-1.2.0.jar
-aa279b955754ce6818b422978de5460ecd3d0810c1e615f94fb0f163b3cc7242  release/adjustablemobspawning-neoforge-1.20.1-1.2.0.jar
-b585313aa4e83f13767017206e9041debeedcd79cf0320442d3ffd97ad4a90a0  release/adjustablemobspawning-neoforge-1.21.1-1.2.0.jar
-270ff058f5880f75e2edb8eda55bbd8ac42d9d1ce57b1ea7d36b83ab351e28fe  common/src/main/resources/native/windows-x86_64/adjustable_mob_spawning_core.dll
+232a2cae13145adc6f0d70fb147621ef6444addb034ef98f70cdf7228ef190aa  release/adjustablemobspawning-fabric-1.20.1-1.2.1.jar
+486d10f7201069003807c8c082d58def913c1fef2890e2b769c9caf941fc0825  release/adjustablemobspawning-fabric-1.21.1-1.2.1.jar
+8337561482755042de0d79bdc45f13ddc4c6cc15e1ff2bae9eab2efae5f99858  release/adjustablemobspawning-neoforge-1.20.1-1.2.1.jar
+22389e9aa4a50f844905632b8df1bf39bf3ae3c8d3f3d4243bd14a76a0aeead4  release/adjustablemobspawning-neoforge-1.21.1-1.2.1.jar
+4fa90fcc23989371cfa2868d2358ff06fce324200f5cbde0197d54208a5658fe  common/src/main/resources/native/windows-x86_64/adjustable_mob_spawning_core.dll

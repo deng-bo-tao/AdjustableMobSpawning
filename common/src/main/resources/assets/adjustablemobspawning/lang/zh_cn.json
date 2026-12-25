@@ -1,6 +1,6 @@
 {
   "modmenu.nameTranslation.adjustablemobspawning": "可调节的生物刷新",
-  "modmenu.descriptionTranslation.adjustablemobspawning": "可调节生物刷新效率、数量上限、刷新范围，并可添加或禁用指定生物。Rust 原生核心，支持模组菜单配置。",
+  "modmenu.descriptionTranslation.adjustablemobspawning": "可调节生物刷新效率、每次刷新数量、最大怪物数量与刷新范围，并可添加或禁用指定生物。支持模组菜单配置。",
   "screen.adjustablemobspawning.title": "可调节的生物刷新",
   "screen.adjustablemobspawning.enabled": "启用刷新调节",
   "screen.adjustablemobspawning.on": "开",

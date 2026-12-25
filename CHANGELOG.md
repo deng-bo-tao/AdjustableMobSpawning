@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 — 2026-12-25
+
+- Added the author-provided **mod portrait** as the mod icon: shown in Fabric Mod Menu / NeoForge mods screen, bundled as `icon.png` in all four jars, and shown at the top of the README and originality statement.
+- Updated mod descriptions on all loaders to reflect the current settings (spawn efficiency, mobs per spawn batch, maximum monsters, spawn range, custom mob lists); removed outdated “mob cap” wording.
+- Rebuilt the four platform jars and re-ran the dedicated-server smoke tests.
+
 ## 1.2.0 — 2026-12-25
 
 - **Clarified and corrected spawn-count control:** the old `mobCapMultiplier` (which only scaled the vanilla per-chunk cap) is replaced by `spawnCountMultiplier` (0–5, default 1.00), a true **mobs-per-spawn-batch multiplier**. It scales each selected candidate's group size (`minCount`/`maxCount`) and `Mob.getMaxSpawnClusterSize()` so a natural spawn batch actually produces more/fewer mobs. `maxMonstersPerPlayer` continues to control the separate per-player monster cap.
