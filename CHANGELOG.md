@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-25
+
+- **Clarified and corrected spawn-count control:** the old `mobCapMultiplier` (which only scaled the vanilla per-chunk cap) is replaced by `spawnCountMultiplier` (0–5, default 1.00), a true **mobs-per-spawn-batch multiplier**. It scales each selected candidate's group size (`minCount`/`maxCount`) and `Mob.getMaxSpawnClusterSize()` so a natural spawn batch actually produces more/fewer mobs. `maxMonstersPerPlayer` continues to control the separate per-player monster cap.
+- **Per-item default buttons:** every configurable row now has its own “默认 / Default” button that resets only that item; the global “Reset defaults” button was removed. Changes are written by “Save & Close”.
+- Label changes: “Mob count cap multiplier” became “Mobs per spawn batch multiplier”; updated Chinese/English translations and README, including explanations of weight, min group size and max group size.
+- Old config files containing `mobCapMultiplier` are accepted; the key is ignored and `spawnCountMultiplier` defaults to 1.00.
+
 ## 1.1.0 — 2026-12-25
 
 - Added `maxMonstersPerPlayer` (integer, 0–10000, default 70) for `MobCategory.MONSTER`. It replaces the vanilla per-player base monster cap while keeping the vanilla player-scaled cap formula (`base × spawnableChunkCount / 289`), so the total monster limit grows with the number of online players. `mobCapMultiplier` still scales all categories afterwards.

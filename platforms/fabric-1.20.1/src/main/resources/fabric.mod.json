@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "adjustablemobspawning",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "可调节的生物刷新 (Adjustable Mob Spawning)",
   "description": "Adjustable mob spawn efficiency, mob cap and spawn range; add or disable custom mobs through the mod menu. Rust native decision core.",
   "authors": ["deng-bo-tao"],

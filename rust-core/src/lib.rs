@@ -2,7 +2,8 @@
 //!
 //! The Minecraft-specific parts (mob registry lookups, Biome spawn lists,
 //! Mixin hooks, config screen) live in the Java layer. The numerical spawn
-//! decisions — number of natural-spawn attempts, scaled mob cap, and range
+//! decisions — number of natural-spawn attempts, per-spawn group count
+//! scaling, and range
 //! test — are implemented here and called through JNI.
 
 use jni::objects::JClass;
@@ -23,13 +24,20 @@ pub fn spawn_attempts(rate: f64, roll: f64) -> i32 {
     (whole as i32 + extra).clamp(0, 100)
 }
 
-/// Scale a vanilla per-chunk mob cap by the configured multiplier.
-pub fn scale_mob_cap(base_cap: i32, multiplier: f64) -> i32 {
-    if !multiplier.is_finite() || multiplier == 1.0 || base_cap <= 0 {
-        return base_cap;
+/// Scale the number of mobs in one natural-spawn batch.
+///
+/// `multiplier == 0` means no mobs per batch. Any positive multiplier keeps
+/// at least one mob, so a fractional multiplier cannot round a group down to
+/// zero. Negative/non-finite values are treated as zero.
+pub fn scale_spawn_count(base_count: i32, multiplier: f64) -> i32 {
+    if !multiplier.is_finite() || multiplier <= 0.0 || base_count <= 0 {
+        return 0;
     }
-    let scaled = (base_cap as f64 * multiplier).round();
-    scaled.clamp(0.0, 1_000_000.0) as i32
+    if multiplier == 1.0 {
+        return base_count;
+    }
+    let scaled = (base_count as f64 * multiplier).round();
+    scaled.clamp(1.0, 100_000.0) as i32
 }
 
 /// Vanilla uses `distanceSquared < 128^2`; the configured range is in blocks.
@@ -57,13 +65,13 @@ pub extern "system" fn Java_com_adjustablemobspawning_nativebridge_NativeBridge_
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_adjustablemobspawning_nativebridge_NativeBridge_nativeScaleMobCap(
+pub extern "system" fn Java_com_adjustablemobspawning_nativebridge_NativeBridge_nativeScaleSpawnCount(
     _env: JNIEnv,
     _class: JClass,
-    base_cap: jint,
+    base_count: jint,
     multiplier: jdouble,
 ) -> jint {
-    scale_mob_cap(base_cap, multiplier)
+    scale_spawn_count(base_count, multiplier)
 }
 
 #[no_mangle]
@@ -104,14 +112,17 @@ mod tests {
     }
 
     #[test]
-    fn mob_cap_scaling() {
-        assert_eq!(scale_mob_cap(70, 1.0), 70);
-        assert_eq!(scale_mob_cap(70, 0.5), 35);
-        assert_eq!(scale_mob_cap(70, 2.0), 140);
-        assert_eq!(scale_mob_cap(70, 0.0), 0);
-        assert_eq!(scale_mob_cap(0, 2.0), 0);
-        assert_eq!(scale_mob_cap(-5, 2.0), -5);
-        assert_eq!(scale_mob_cap(70, f64::NAN), 70);
+    fn spawn_count_scaling() {
+        assert_eq!(scale_spawn_count(2, 1.0), 2);
+        assert_eq!(scale_spawn_count(4, 0.5), 2);
+        assert_eq!(scale_spawn_count(2, 0.5), 1);
+        assert_eq!(scale_spawn_count(2, 2.0), 4);
+        assert_eq!(scale_spawn_count(4, 2.0), 8);
+        assert_eq!(scale_spawn_count(1, 0.25), 1);
+        assert_eq!(scale_spawn_count(4, 0.0), 0);
+        assert_eq!(scale_spawn_count(4, -1.0), 0);
+        assert_eq!(scale_spawn_count(0, 2.0), 0);
+        assert_eq!(scale_spawn_count(4, f64::NAN), 0);
     }
 
     #[test]

@@ -36,8 +36,12 @@ public final class SpawnConfig {
     /** Multiplier for natural spawn attempts (0..5). 1 = vanilla. */
     public double spawnRate = 1.0;
 
-    /** Multiplier for the per-chunk mob cap (0..5). 1 = vanilla. */
-    public double mobCapMultiplier = 1.0;
+    /**
+     * Multiplier for the number of mobs in one natural-spawn batch (0..5).
+     * 1 = vanilla. Applies to the candidate's min/max group size and the
+     * mob's max spawn cluster size.
+     */
+    public double spawnCountMultiplier = 1.0;
 
     /**
      * Base per-player monster cap for MobCategory.MONSTER (0..10000).
@@ -138,7 +142,7 @@ public final class SpawnConfig {
         SpawnConfig out = new SpawnConfig();
         out.enabled = this.enabled;
         out.spawnRate = this.spawnRate;
-        out.mobCapMultiplier = this.mobCapMultiplier;
+        out.spawnCountMultiplier = this.spawnCountMultiplier;
         out.maxMonstersPerPlayer = this.maxMonstersPerPlayer;
         out.spawnRangeBlocks = this.spawnRangeBlocks;
         out.disabledMobs = new ArrayList<>(this.disabledMobs == null ? List.of() : this.disabledMobs);
@@ -152,9 +156,9 @@ public final class SpawnConfig {
 
     public void normalize() {
         if (!Double.isFinite(spawnRate)) spawnRate = 1.0;
-        if (!Double.isFinite(mobCapMultiplier)) mobCapMultiplier = 1.0;
+        if (!Double.isFinite(spawnCountMultiplier)) spawnCountMultiplier = 1.0;
         spawnRate = clamp(spawnRate, 0.0, 5.0);
-        mobCapMultiplier = clamp(mobCapMultiplier, 0.0, 5.0);
+        spawnCountMultiplier = clamp(spawnCountMultiplier, 0.0, 5.0);
         maxMonstersPerPlayer = Math.max(0, Math.min(10000, maxMonstersPerPlayer));
         spawnRangeBlocks = Math.max(24, Math.min(128, spawnRangeBlocks));
         extraMobWeight = Math.max(1, Math.min(1000, extraMobWeight));

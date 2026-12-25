@@ -18,7 +18,7 @@ public final class NativeBridge {
     public static final int ABI_VERSION = 10000;
 
     private static final String RESOURCE = "/native/windows-x86_64/adjustable_mob_spawning_core.dll";
-    private static final String DLL_VERSION = "1.1.0";
+    private static final String DLL_VERSION = "1.2.0";
 
     private static boolean attempted;
     private static volatile boolean loaded;
@@ -91,15 +91,15 @@ public final class NativeBridge {
         return fallbackSpawnAttempts(rate, roll);
     }
 
-    public static int scaleMobCap(int baseCap, double multiplier) {
+    public static int scaleSpawnCount(int baseCount, double multiplier) {
         if (loaded) {
             try {
-                return nativeScaleMobCap(baseCap, multiplier);
+                return nativeScaleSpawnCount(baseCount, multiplier);
             } catch (Throwable t) {
                 fail(t);
             }
         }
-        return fallbackScaleMobCap(baseCap, multiplier);
+        return fallbackScaleSpawnCount(baseCount, multiplier);
     }
 
     public static boolean inRange(double distanceSquared, int rangeBlocks) {
@@ -128,12 +128,15 @@ public final class NativeBridge {
         return Math.max(0, Math.min(100, whole + (roll < fraction ? 1 : 0)));
     }
 
-    static int fallbackScaleMobCap(int baseCap, double multiplier) {
-        if (!Double.isFinite(multiplier) || multiplier == 1.0 || baseCap <= 0) {
-            return baseCap;
+    static int fallbackScaleSpawnCount(int baseCount, double multiplier) {
+        if (!Double.isFinite(multiplier) || multiplier <= 0.0 || baseCount <= 0) {
+            return 0;
         }
-        long scaled = Math.round(baseCap * multiplier);
-        return (int) Math.max(0L, Math.min(1_000_000L, scaled));
+        if (multiplier == 1.0) {
+            return baseCount;
+        }
+        long scaled = Math.round(baseCount * multiplier);
+        return (int) Math.max(1L, Math.min(100_000L, scaled));
     }
 
     static boolean fallbackInRange(double distanceSquared, int rangeBlocks) {
@@ -144,7 +147,7 @@ public final class NativeBridge {
 
     private static native int nativeSpawnAttempts(double rate, double roll);
 
-    private static native int nativeScaleMobCap(int baseCap, double multiplier);
+    private static native int nativeScaleSpawnCount(int baseCount, double multiplier);
 
     private static native boolean nativeInRange(double distanceSquared, int rangeBlocks);
 }

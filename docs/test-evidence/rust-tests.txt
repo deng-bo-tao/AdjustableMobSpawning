@@ -2,8 +2,8 @@
 running 4 tests
 test tests::attempts_are_clamped_and_reject_invalid_rates ... ok
 test tests::attempts_follow_vanilla_and_multipliers ... ok
-test tests::mob_cap_scaling ... ok
 test tests::range_test_matches_vanilla_square_check ... ok
+test tests::spawn_count_scaling ... ok
 
 test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
 
@@ -14,6 +14,9 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 
 [stderr]
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.04s
-     Running unittests src\lib.rs (E:\mc\adjustablemobspawning_target\debug\build\adjustable_mob_spawning_core/702aab5607a17565\out\adjustable_mob_spawning_core-702aab5607a17565.exe)
+   Compiling jni-sys v0.3.1
+   Compiling jni v0.21.1
+   Compiling adjustable_mob_spawning_core v1.2.0 (E:\AI浣跨敤\adjustablemobspawning\rust-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.82s
+     Running unittests src\lib.rs (E:\mc\adjustablemobspawning_target\debug\build\adjustable_mob_spawning_core/a0df035e29603573\out\adjustable_mob_spawning_core-a0df035e29603573.exe)
    Doc-tests adjustable_mob_spawning_core

@@ -7,7 +7,7 @@
   "screen.adjustablemobspawning.off": "关",
   "screen.adjustablemobspawning.max_monsters": "最大怪物数量 / 每名玩家（0–10000）",
   "screen.adjustablemobspawning.spawn_rate": "刷新效率倍率（0–5；1 = 原版）",
-  "screen.adjustablemobspawning.mob_cap": "生物数量上限倍率（0–5；1 = 原版）",
+  "screen.adjustablemobspawning.spawn_count": "每次刷新生物数量倍率（0–5；1 = 原版）",
   "screen.adjustablemobspawning.spawn_range": "刷新范围（格，24–128）",
   "screen.adjustablemobspawning.disabled_mobs": "禁用刷新的生物 — 逗号分隔实体 ID",
   "screen.adjustablemobspawning.extra_mobs": "添加的自定义生物 — 逗号分隔实体 ID",
@@ -16,6 +16,7 @@
   "screen.adjustablemobspawning.extra_max_count": "最大群数",
   "screen.adjustablemobspawning.save": "保存并关闭",
   "screen.adjustablemobspawning.cancel": "取消",
-  "screen.adjustablemobspawning.reset": "恢复默认值",
+  "screen.adjustablemobspawning.default": "默认",
+  "screen.adjustablemobspawning.default_short": "默认",
   "screen.adjustablemobspawning.invalid_number": "数字无效，请修正后重试"
 }

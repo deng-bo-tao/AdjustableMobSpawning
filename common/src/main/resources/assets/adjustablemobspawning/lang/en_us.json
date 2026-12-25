@@ -7,7 +7,7 @@
   "screen.adjustablemobspawning.off": "OFF",
   "screen.adjustablemobspawning.max_monsters": "Max monsters per player (0–10000)",
   "screen.adjustablemobspawning.spawn_rate": "Spawn efficiency multiplier (0–5; 1 = vanilla)",
-  "screen.adjustablemobspawning.mob_cap": "Mob count cap multiplier (0–5; 1 = vanilla)",
+  "screen.adjustablemobspawning.spawn_count": "Mobs per spawn batch multiplier (0–5; 1 = vanilla)",
   "screen.adjustablemobspawning.spawn_range": "Spawn range in blocks (24–128)",
   "screen.adjustablemobspawning.disabled_mobs": "Disabled mobs — comma-separated entity IDs",
   "screen.adjustablemobspawning.extra_mobs": "Added custom mobs — comma-separated entity IDs",
@@ -16,6 +16,7 @@
   "screen.adjustablemobspawning.extra_max_count": "Max group",
   "screen.adjustablemobspawning.save": "Save & Close",
   "screen.adjustablemobspawning.cancel": "Cancel",
-  "screen.adjustablemobspawning.reset": "Reset defaults",
+  "screen.adjustablemobspawning.default": "Default",
+  "screen.adjustablemobspawning.default_short": "Def.",
   "screen.adjustablemobspawning.invalid_number": "Invalid number — fix the fields and try again"
 }

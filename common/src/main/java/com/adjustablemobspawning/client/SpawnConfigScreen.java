@@ -13,18 +13,25 @@ import java.util.Locale;
 
 /**
  * Vanilla-widget config screen used by Mod Menu on Fabric and by the Config
- * button on both NeoForge versions. All values are saveable from one screen.
+ * button on both NeoForge versions. Every editable item has its own "Default"
+ * button that resets only that item; the values are saved with Save & Close.
  */
 public final class SpawnConfigScreen extends Screen {
+    private static final String DEFAULT_MAX_MONSTERS = "70";
+    private static final String DEFAULT_MULTIPLIER = "1.00";
+    private static final String DEFAULT_RANGE = "128";
+    private static final String DEFAULT_WEIGHT = "10";
+    private static final String DEFAULT_GROUP_COUNT = "1";
+
     private final Screen parent;
     private final List<Label> labels = new ArrayList<>();
     private SpawnConfig draft;
     private int statusY;
     private String status = "";
 
-    private EditBox spawnRateBox;
-    private EditBox mobCapBox;
     private EditBox maxMonstersBox;
+    private EditBox spawnRateBox;
+    private EditBox spawnCountBox;
     private EditBox rangeBox;
     private EditBox disabledBox;
     private EditBox extraBox;
@@ -46,73 +53,75 @@ public final class SpawnConfigScreen extends Screen {
         int left = this.width / 2 - 155;
         int y = Math.max(30, this.height / 2 - 140);
         int rowH = 34;
-        int fieldWidth = 310;
+        int editWidth = 246;
+        int resetWidth = 60;
 
         this.enabledButton = this.addRenderableWidget(
                 Button.builder(enabledText(), button -> {
                     this.draft.enabled = !this.draft.enabled;
                     button.setMessage(enabledText());
-                }).bounds(left, y, fieldWidth, 20).build());
+                }).bounds(left, y, editWidth, 20).build());
+        this.addRenderableWidget(Button.builder(defaultLabel(false), button -> {
+            this.draft.enabled = true;
+            this.enabledButton.setMessage(enabledText());
+        }).bounds(left + editWidth + 4, y, resetWidth, 20).build());
         y += 27;
 
         this.maxMonstersBox = addField("screen.adjustablemobspawning.max_monsters",
-                Integer.toString(draft.maxMonstersPerPlayer), left, y, fieldWidth, 6);
+                Integer.toString(draft.maxMonstersPerPlayer), DEFAULT_MAX_MONSTERS, left, y, editWidth, 6, resetWidth);
         y += rowH;
         this.spawnRateBox = addField("screen.adjustablemobspawning.spawn_rate",
-                String.format(Locale.ROOT, "%.2f", draft.spawnRate), left, y, fieldWidth, 16);
+                String.format(Locale.ROOT, "%.2f", draft.spawnRate), DEFAULT_MULTIPLIER,
+                left, y, editWidth, 16, resetWidth);
         y += rowH;
-        this.mobCapBox = addField("screen.adjustablemobspawning.mob_cap",
-                String.format(Locale.ROOT, "%.2f", draft.mobCapMultiplier), left, y, fieldWidth, 16);
+        this.spawnCountBox = addField("screen.adjustablemobspawning.spawn_count",
+                String.format(Locale.ROOT, "%.2f", draft.spawnCountMultiplier), DEFAULT_MULTIPLIER,
+                left, y, editWidth, 16, resetWidth);
         y += rowH;
         this.rangeBox = addField("screen.adjustablemobspawning.spawn_range",
-                Integer.toString(draft.spawnRangeBlocks), left, y, fieldWidth, 8);
+                Integer.toString(draft.spawnRangeBlocks), DEFAULT_RANGE, left, y, editWidth, 8, resetWidth);
         y += rowH;
         this.disabledBox = addField("screen.adjustablemobspawning.disabled_mobs",
-                String.join(", ", draft.disabledMobs), left, y, fieldWidth, 512);
+                String.join(", ", draft.disabledMobs), "", left, y, editWidth, 512, resetWidth);
         y += rowH;
         this.extraBox = addField("screen.adjustablemobspawning.extra_mobs",
-                String.join(", ", draft.extraMobs), left, y, fieldWidth, 512);
+                String.join(", ", draft.extraMobs), "", left, y, editWidth, 512, resetWidth);
         y += rowH;
 
-        this.extraWeightBox = addFieldAt("screen.adjustablemobspawning.extra_weight",
-                Integer.toString(draft.extraMobWeight), left, y, 96, 6);
-        this.extraMinBox = addFieldAt("screen.adjustablemobspawning.extra_min_count",
-                Integer.toString(draft.extraMobMinCount), left + 110, y, 96, 5);
-        this.extraMaxBox = addFieldAt("screen.adjustablemobspawning.extra_max_count",
-                Integer.toString(draft.extraMobMaxCount), left + 214, y, 96, 5);
+        int smallEdit = 62;
+        int smallReset = 34;
+        this.extraWeightBox = addField("screen.adjustablemobspawning.extra_weight",
+                Integer.toString(draft.extraMobWeight), DEFAULT_WEIGHT, left, y, smallEdit, 6, smallReset);
+        this.extraMinBox = addField("screen.adjustablemobspawning.extra_min_count",
+                Integer.toString(draft.extraMobMinCount), DEFAULT_GROUP_COUNT, left + 105, y, smallEdit, 5, smallReset);
+        this.extraMaxBox = addField("screen.adjustablemobspawning.extra_max_count",
+                Integer.toString(draft.extraMobMaxCount), DEFAULT_GROUP_COUNT, left + 210, y, smallEdit, 5, smallReset);
         y += rowH;
 
-        int bw = 99;
+        int bw = 150;
         this.addRenderableWidget(Button.builder(Component.translatable("screen.adjustablemobspawning.save"),
                 b -> this.saveAndClose()).bounds(left, y, bw, 20).build());
         this.addRenderableWidget(Button.builder(Component.translatable("screen.adjustablemobspawning.cancel"),
-                b -> this.onClose()).bounds(left + 105, y, bw, 20).build());
-        this.addRenderableWidget(Button.builder(Component.translatable("screen.adjustablemobspawning.reset"),
-                b -> {
-                    this.draft = new SpawnConfig();
-                    this.draft.normalize();
-                    this.status = "";
-                    this.rebuildWidgets();
-                }).bounds(left + 210, y, bw, 20).build());
+                b -> this.onClose()).bounds(left + 160, y, bw, 20).build());
 
         this.statusY = y + 28;
     }
 
-    private EditBox addField(String labelKey, String value, int x, int y, int width, int maxLength) {
-        labels.add(new Label(labelKey, x, y));
-        return addFieldAtNoLabel(value, x, y + 11, width, maxLength);
+    private Component defaultLabel(boolean shortLabel) {
+        return Component.translatable(shortLabel
+                ? "screen.adjustablemobspawning.default_short"
+                : "screen.adjustablemobspawning.default");
     }
 
-    private EditBox addFieldAt(String labelKey, String value, int x, int y, int width, int maxLength) {
+    private EditBox addField(String labelKey, String value, String defaultValue, int x, int y,
+                             int editWidth, int maxLength, int resetWidth) {
         labels.add(new Label(labelKey, x, y));
-        return addFieldAtNoLabel(value, x, y + 11, width, maxLength);
-    }
-
-    private EditBox addFieldAtNoLabel(String value, int x, int y, int width, int maxLength) {
-        EditBox box = new EditBox(this.font, x, y, width, 18, Component.empty());
+        EditBox box = new EditBox(this.font, x, y + 11, editWidth, 18, Component.empty());
         box.setMaxLength(maxLength);
         box.setValue(value);
         this.addRenderableWidget(box);
+        this.addRenderableWidget(Button.builder(defaultLabel(resetWidth < 50), button -> box.setValue(defaultValue))
+                .bounds(x + editWidth + 4, y + 11, resetWidth, 18).build());
         return box;
     }
 
@@ -126,9 +135,9 @@ public final class SpawnConfigScreen extends Screen {
 
     private boolean applyFields() {
         try {
-            draft.spawnRate = Double.parseDouble(spawnRateBox.getValue().trim());
-            draft.mobCapMultiplier = Double.parseDouble(mobCapBox.getValue().trim());
             draft.maxMonstersPerPlayer = Integer.parseInt(maxMonstersBox.getValue().trim());
+            draft.spawnRate = Double.parseDouble(spawnRateBox.getValue().trim());
+            draft.spawnCountMultiplier = Double.parseDouble(spawnCountBox.getValue().trim());
             draft.spawnRangeBlocks = Integer.parseInt(rangeBox.getValue().trim());
             draft.disabledMobs = splitList(disabledBox.getValue());
             draft.extraMobs = splitList(extraBox.getValue());

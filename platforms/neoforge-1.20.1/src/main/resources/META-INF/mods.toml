@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="adjustablemobspawning"
-version="1.1.0"
+version="1.2.0"
 displayName="可调节的生物刷新 (Adjustable Mob Spawning)"
 authors="deng-bo-tao"
 description='''可调节的生物刷新 / Adjustable Mob Spawning — adjust mob spawn efficiency, mob cap and spawn range, and add or disable custom mobs through the mod-menu config screen. Rust native decision core via JNI. NeoForge 1.20.1 (47.1.x).'''
