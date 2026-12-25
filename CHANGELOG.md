@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.2 — 2026-12-25
+
+- **Fixed a crash when Carpet is installed** (`@Redirect conflict` / `InjectionError` in `NaturalSpawnerMixin`). Carpet redirects the same `spawnForChunk → spawnCategoryForChunk` call to implement its spawn-tries multiplier; two competing redirectors on that call site caused Mixin to skip ours and fail the required-injection check.
+- Spawn-rate multiplier now redirects the inner `spawnCategoryForChunk → spawnCategoryForPosition` call, so it no longer competes with Carpet; Carpet's spawn tries and our `spawnRate` compose. The redirect is also `require = 0` as a last-resort guard against future redirect conflicts.
+- Maximum-monster override now applies at `MobCategory.getMaxInstancesPerChunk` HEAD with priority 2000, so it still takes effect when Carpet's own HEAD mixin is present. Non-MONSTER categories are left alone for Carpet's mobcap rules.
+- Updated the NeoForge 1.20.1 SRG refmap for the nested redirect target; rebuilt and re-tested all four platform jars.
+
 ## 1.2.1 — 2026-12-25
 
 - Added the author-provided **mod portrait** as the mod icon: shown in Fabric Mod Menu / NeoForge mods screen, bundled as `icon.png` in all four jars, and shown at the top of the README and originality statement.

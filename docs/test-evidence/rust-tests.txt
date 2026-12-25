@@ -14,9 +14,6 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 
 [stderr]
-   Compiling jni-sys v0.3.1
-   Compiling jni v0.21.1
-   Compiling adjustable_mob_spawning_core v1.2.0 (E:\AI浣跨敤\adjustablemobspawning\rust-core)
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.82s
-     Running unittests src\lib.rs (E:\mc\adjustablemobspawning_target\debug\build\adjustable_mob_spawning_core/a0df035e29603573\out\adjustable_mob_spawning_core-a0df035e29603573.exe)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.04s
+     Running unittests src\lib.rs (E:\mc\adjustablemobspawning_target\debug\build\adjustable_mob_spawning_core/529e753987f40506\out\adjustable_mob_spawning_core-529e753987f40506.exe)
    Doc-tests adjustable_mob_spawning_core

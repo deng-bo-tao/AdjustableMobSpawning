@@ -1,60 +1,495 @@
-[19:30:38] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
-[19:30:38] [main/WARN]: Warnings were found!
- - 模组 '可调节的生物刷新 (Adjustable Mob Spawning)' (adjustablemobspawning) 1.2.1 建议安装 modmenu 的 任意版本，但没有安装它！
+[23:05:28] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+[23:05:28] [main/WARN]: Warnings were found!
+ - 模组 '可调节的生物刷新 (Adjustable Mob Spawning)' (adjustablemobspawning) 1.2.2 建议安装 modmenu 的 任意版本，但没有安装它！
 	 - 为了最佳体验，您应该安装 modmenu 的 任意版本。
-[19:30:38] [main/INFO]: Loading 5 mods:
-	- adjustablemobspawning 1.2.1
+[23:05:28] [main/INFO]: Loading 44 mods:
+	- adjustablemobspawning 1.2.2
+	- chunkloadingblock 1.1.1
+	- fabric-api 0.116.19+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.20+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.8+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.2+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.1+467044f319
+	   |-- fabric-item-group-api-v1 4.1.8+def88e3a19
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.16+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.4+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.2+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.2+c57a902519
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-tag-api-v1 1.3.1+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
 	- fabricloader 0.19.5
 	   \-- mixinextras 0.5.5
 	- java 21
 	- minecraft 1.21.1
-[19:30:38] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/mc/.minecraft/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[19:30:38] [main/INFO]: Attempting to load Fernflower decompiler (Threaded mode)
-[19:30:38] [main/INFO]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
-[19:30:38] [main/WARN]: Compatibility level JAVA_21 specified by adjustablemobspawning.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
-[19:30:38] [main/INFO]: Preparing mixins for MixinEnvironment[DEFAULT]
-[19:30:38] [main/INFO]: Selecting config adjustablemobspawning.mixins.json
-[19:30:38] [main/INFO]: Selecting config mixinextras.init.mixins.json
-[19:30:38] [main/INFO]: Preparing adjustablemobspawning.mixins.json (4)
-[19:30:38] [main/INFO]: Preparing mixinextras.init.mixins.json (0)
-[19:30:41] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[19:30:41] [main/INFO]: Mixing MobMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1308
-[19:30:42] [main/INFO]: Mixing MobCategoryMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1311
-[19:30:44] [main/INFO]: [AdjustableMobSpawning] config=.\config\adjustablemobspawning.json rustCoreLoaded=true (loaded)
-[19:30:44] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[19:30:45] [main/INFO]: Loaded 1290 recipes
-[19:30:45] [main/INFO]: Loaded 1399 advancements
-[19:30:45] [Server thread/INFO]: Starting minecraft server version 1.21.1
-[19:30:45] [Server thread/INFO]: Loading properties
-[19:30:45] [Server thread/INFO]: Default game type: SURVIVAL
-[19:30:45] [Server thread/INFO]: Generating keypair
-[19:30:45] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25577
-[19:30:45] [Server thread/INFO]: Using default channel type
-[19:30:45] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[19:30:45] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[19:30:45] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[19:30:45] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[19:30:45] [Server thread/INFO]: Preparing level "world"
-[19:30:46] [Server thread/INFO]: Mixing ChunkMapMixin from adjustablemobspawning.mixins.json into net.minecraft.class_3898
-[19:30:46] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[19:30:46] [Worker-Main-4/INFO]: Preparing spawn area: 0%
-[19:30:46] [Server thread/INFO]: Time elapsed: 285 ms
-[19:30:46] [Server thread/INFO]: Done (0.854s)! For help, type "help"
-[19:30:46] [Server thread/INFO]: Starting remote control listener
-[19:30:46] [Server thread/INFO]: Thread RCON Listener started
-[19:30:46] [Server thread/INFO]: RCON running on 127.0.0.1:25677
-[19:30:46] [Server thread/INFO]: Mixing NaturalSpawnerMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1948
-[19:30:47] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[19:30:47] [Server thread/INFO]: [Rcon: Stopping the server]
-[19:30:47] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[19:30:47] [Server thread/INFO]: Stopping server
-[19:30:47] [Server thread/INFO]: Saving players
-[19:30:47] [Server thread/INFO]: Saving worlds
-[19:30:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[19:30:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[19:30:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[19:30:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[19:30:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[19:30:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[19:30:47] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[19:30:47] [Server thread/INFO]: Thread RCON Listener stopped
+[23:05:28] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/mc/.minecraft/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[23:05:28] [main/INFO]: Attempting to load Fernflower decompiler (Threaded mode)
+[23:05:28] [main/INFO]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[23:05:28] [main/WARN]: Compatibility level JAVA_21 specified by adjustablemobspawning.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-api-lookup-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-biome-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-block-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-block-view-api-v2.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-command-api-v2.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-content-registries-v0.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-convention-tags-api-v2.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-crash-report-info-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-data-attachment-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-data-generation-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-dimensions-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-entity-events-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-events-interaction-v0.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-game-rule-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-item-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-item-group-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-lifecycle-events-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-loot-api-v2.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-loot-api-v3.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-message-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-networking-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-object-builder-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-recipe-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-registry-sync-v0.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-rendering-data-attachment-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-resource-conditions-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-resource-loader-v0.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-screen-handler-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/WARN]: Compatibility level JAVA_17 specified by fabric-transfer-api-v1.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[23:05:28] [main/INFO]: Preparing mixins for MixinEnvironment[DEFAULT]
+[23:05:28] [main/INFO]: Selecting config adjustablemobspawning.mixins.json
+[23:05:28] [main/INFO]: Selecting config chunkloadingblock.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-api-lookup-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-biome-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-block-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-block-view-api-v2.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-command-api-v2.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-content-registries-v0.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-convention-tags-api-v2.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-crash-report-info-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-data-attachment-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-data-generation-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-dimensions-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-entity-events-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-events-interaction-v0.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-game-rule-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-item-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-item-group-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-lifecycle-events-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-loot-api-v2.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-loot-api-v3.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-message-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-networking-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-object-builder-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-recipe-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-registry-sync-v0.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-rendering-data-attachment-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-resource-conditions-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-resource-loader-v0.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-screen-handler-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-tag-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config fabric-transfer-api-v1.mixins.json
+[23:05:28] [main/INFO]: Selecting config mixinextras.init.mixins.json
+[23:05:28] [main/INFO]: Preparing adjustablemobspawning.mixins.json (4)
+[23:05:28] [main/INFO]: Preparing chunkloadingblock.mixins.json (3)
+[23:05:28] [main/INFO]: Preparing fabric-api-lookup-api-v1.mixins.json (2)
+[23:05:28] [main/INFO]: Preparing fabric-biome-api-v1.mixins.json (9)
+[23:05:28] [main/INFO]: Preparing fabric-block-api-v1.mixins.json (5)
+[23:05:28] [main/INFO]: Preparing fabric-block-view-api-v2.mixins.json (3)
+[23:05:28] [main/INFO]: Preparing fabric-command-api-v2.mixins.json (5)
+[23:05:28] [main/INFO]: Preparing fabric-content-registries-v0.mixins.json (13)
+[23:05:28] [main/INFO]: Preparing fabric-convention-tags-api-v2.mixins.json (1)
+[23:05:28] [main/INFO]: Preparing fabric-crash-report-info-v1.mixins.json (1)
+[23:05:28] [main/INFO]: Preparing fabric-data-attachment-api-v1.mixins.json (15)
+[23:05:29] [main/INFO]: Preparing fabric-data-generation-api-v1.mixins.json (12)
+[23:05:29] [main/INFO]: Preparing fabric-dimensions-v1.mixins.json (4)
+[23:05:29] [main/INFO]: Preparing fabric-entity-events-v1.mixins.json (12)
+[23:05:29] [main/INFO]: Preparing fabric-events-interaction-v0.mixins.json (4)
+[23:05:29] [main/INFO]: Preparing fabric-game-rule-api-v1.mixins.json (6)
+[23:05:29] [main/INFO]: Preparing fabric-item-api-v1.mixins.json (17)
+[23:05:29] [main/INFO]: Preparing fabric-item-group-api-v1.mixins.json (3)
+[23:05:29] [main/INFO]: Preparing fabric-lifecycle-events-v1.mixins.json (11)
+[23:05:29] [main/INFO]: Preparing fabric-loot-api-v2.mixins.json (2)
+[23:05:29] [main/INFO]: Preparing fabric-loot-api-v3.mixins.json (6)
+[23:05:29] [main/INFO]: Preparing fabric-message-api-v1.mixins.json (2)
+[23:05:29] [main/INFO]: Preparing fabric-networking-api-v1.mixins.json (19)
+[23:05:29] [main/INFO]: Preparing fabric-object-builder-v1.mixins.json (11)
+[23:05:29] [main/INFO]: Preparing fabric-recipe-api-v1.mixins.json (4)
+[23:05:29] [main/INFO]: Preparing fabric-registry-sync-v0.mixins.json (15)
+[23:05:29] [main/INFO]: Preparing fabric-rendering-data-attachment-v1.mixins.json (2)
+[23:05:29] [main/INFO]: Preparing fabric-resource-conditions-api-v1.mixins.json (10)
+[23:05:29] [main/INFO]: Preparing fabric-resource-loader-v0.mixins.json (14)
+[23:05:29] [main/INFO]: Preparing fabric-screen-handler-api-v1.mixins.json (2)
+[23:05:29] [main/INFO]: Preparing fabric-tag-api-v1.mixins.json (3)
+[23:05:29] [main/INFO]: Preparing fabric-transfer-api-v1.mixins.json (15)
+[23:05:29] [main/INFO]: Preparing mixinextras.init.mixins.json (0)
+[23:05:29] [main/INFO]: Prepared 235 mixins in 0.263 sec (1.1ms avg) (0ms load, 0ms transform, 0ms plugin)
+[23:05:29] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[23:05:29] [main/INFO]: Mixing server.MainMixin from fabric-data-generation-api-v1.mixins.json into net.minecraft.server.Main
+[23:05:29] [main/WARN]: fabric-data-generation-api-v1.mixins.json:server.MainMixin from mod fabric-data-generation-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Mixing MainMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.server.Main
+[23:05:29] [main/WARN]: fabric-registry-sync-v0.mixins.json:MainMixin from mod fabric-registry-sync-v0: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Mixing SystemDetailsMixin from fabric-crash-report-info-v1.mixins.json into net.minecraft.class_6396
+[23:05:29] [main/WARN]: fabric-crash-report-info-v1.mixins.json:SystemDetailsMixin from mod fabric-crash-report-info-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$appendMods$1(Lnet/fabricmc/loader/api/ModContainer;)Ljava/lang/String; to mdb9de00$fabric-crash-report-info-v1$lambda$appendMods$1$0 in fabric-crash-report-info-v1.mixins.json:SystemDetailsMixin from mod fabric-crash-report-info-v1
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$fillSystemDetails$0()Ljava/lang/String; to mdb9de00$fabric-crash-report-info-v1$lambda$fillSystemDetails$0$1 in fabric-crash-report-info-v1.mixins.json:SystemDetailsMixin from mod fabric-crash-report-info-v1
+[23:05:29] [main/INFO]: Mixing BootstrapMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2966
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$initialize$1(Lnet/minecraft/class_3611;)Ljava/util/Collection; to mdb9de00$fabric-registry-sync-v0$lambda$initialize$1$0 in fabric-registry-sync-v0.mixins.json:BootstrapMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$initialize$0(Lnet/minecraft/class_2248;)Ljava/util/Collection; to mdb9de00$fabric-registry-sync-v0$lambda$initialize$0$1 in fabric-registry-sync-v0.mixins.json:BootstrapMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Mixing RegistryMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2378
+[23:05:29] [main/INFO]: Mixing RegistriesMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_7923
+[23:05:29] [main/WARN]: fabric-item-api-v1.mixins.json:RegistriesMixin from mod fabric-item-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Mixing RegistriesAccessor from fabric-registry-sync-v0.mixins.json into net.minecraft.class_7923
+[23:05:29] [main/INFO]: Renaming @Accessor method getROOT()Lnet/minecraft/class_2385; to getROOT$fabric-registry-sync-v0_$md$b9de00$0 in fabric-registry-sync-v0.mixins.json:RegistriesAccessor from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Mixing RegistriesMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_7923
+[23:05:29] [main/INFO]: Mixing SimpleRegistryAccessor from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2370
+[23:05:29] [main/INFO]: Mixing SimpleRegistryMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2370
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$init$4([Lnet/fabricmc/fabric/api/event/registry/RegistryIdRemapCallback;)Lnet/fabricmc/fabric/api/event/registry/RegistryIdRemapCallback; to mdb9de00$fabric-registry-sync-v0$lambda$init$4$0 in fabric-registry-sync-v0.mixins.json:SimpleRegistryMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$init$3([Lnet/fabricmc/fabric/api/event/registry/RegistryIdRemapCallback;Lnet/fabricmc/fabric/api/event/registry/RegistryIdRemapCallback$RemapState;)V to mdb9de00$fabric-registry-sync-v0$lambda$init$3$1 in fabric-registry-sync-v0.mixins.json:SimpleRegistryMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$init$2(ILnet/minecraft/class_2960;Ljava/lang/Object;)V to mdb9de00$fabric-registry-sync-v0$lambda$init$2$2 in fabric-registry-sync-v0.mixins.json:SimpleRegistryMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$init$1([Lnet/fabricmc/fabric/api/event/registry/RegistryEntryAddedCallback;)Lnet/fabricmc/fabric/api/event/registry/RegistryEntryAddedCallback; to mdb9de00$fabric-registry-sync-v0$lambda$init$1$3 in fabric-registry-sync-v0.mixins.json:SimpleRegistryMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$init$0([Lnet/fabricmc/fabric/api/event/registry/RegistryEntryAddedCallback;ILnet/minecraft/class_2960;Ljava/lang/Object;)V to mdb9de00$fabric-registry-sync-v0$lambda$init$0$4 in fabric-registry-sync-v0.mixins.json:SimpleRegistryMixin from mod fabric-registry-sync-v0
+[23:05:29] [main/INFO]: Mixing RegistryKeysMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_7924
+[23:05:29] [main/INFO]: Mixing PacketByteBufMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_2540
+[23:05:29] [main/WARN]: fabric-networking-api-v1.mixins.json:PacketByteBufMixin from mod fabric-networking-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Mixing ArgumentTypesAccessor from fabric-command-api-v2.mixins.json into net.minecraft.class_2316
+[23:05:29] [main/WARN]: fabric-command-api-v2.mixins.json:ArgumentTypesAccessor from mod fabric-command-api-v2: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Renaming @Accessor method fabric_getClassMap()Ljava/util/Map; to fabric_getClassMap$fabric-command-api-v2_$md$b9de00$0 in fabric-command-api-v2.mixins.json:ArgumentTypesAccessor from mod fabric-command-api-v2
+[23:05:29] [main/INFO]: Mixing ItemGroupsMixin from fabric-item-group-api-v1.mixins.json into net.minecraft.class_7706
+[23:05:29] [main/WARN]: fabric-item-group-api-v1.mixins.json:ItemGroupsMixin from mod fabric-item-group-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:29] [main/INFO]: Renaming synthetic method lambda$paginateGroups$0(Lnet/minecraft/class_6880$class_6883;Lnet/minecraft/class_6880$class_6883;)I to mdb9de00$fabric-item-group-api-v1$lambda$paginateGroups$0$0 in fabric-item-group-api-v1.mixins.json:ItemGroupsMixin from mod fabric-item-group-api-v1
+[23:05:30] [main/INFO]: Mixing ItemGroupAccessor from fabric-item-group-api-v1.mixins.json into net.minecraft.class_1761
+[23:05:30] [main/INFO]: Mixing ItemGroupMixin from fabric-item-group-api-v1.mixins.json into net.minecraft.class_1761
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$getStacks$0(Lnet/minecraft/class_1761;)Ljava/lang/IllegalStateException; to mdb9de00$fabric-item-group-api-v1$lambda$getStacks$0$0 in fabric-item-group-api-v1.mixins.json:ItemGroupMixin from mod fabric-item-group-api-v1
+[23:05:30] [main/INFO]: Mixing FireBlockMixin from fabric-content-registries-v0.mixins.json into net.minecraft.class_2358
+[23:05:30] [main/WARN]: fabric-content-registries-v0.mixins.json:FireBlockMixin from mod fabric-content-registries-v0: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing BlockMixin from fabric-block-api-v1.mixins.json into net.minecraft.class_2248
+[23:05:30] [main/WARN]: fabric-block-api-v1.mixins.json:BlockMixin from mod fabric-block-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing AbstractBlockAccessor from fabric-object-builder-v1.mixins.json into net.minecraft.class_4970
+[23:05:30] [main/WARN]: fabric-object-builder-v1.mixins.json:AbstractBlockAccessor from mod fabric-object-builder-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing BlockViewMixin from fabric-block-view-api-v2.mixins.json into net.minecraft.class_1922
+[23:05:30] [main/WARN]: fabric-block-view-api-v2.mixins.json:BlockViewMixin from mod fabric-block-view-api-v2: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing AttachmentTargetsMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_1297
+[23:05:30] [main/WARN]: fabric-data-attachment-api-v1.mixins.json:AttachmentTargetsMixin from mod fabric-data-attachment-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_readAttachmentsFromNbt$0(Lnet/minecraft/class_7225$class_7874;Lnet/fabricmc/fabric/api/attachment/v1/AttachmentType;Ljava/lang/Object;)V to mdb9de00$fabric-data-attachment-api-v1$lambda$fabric_readAttachmentsFromNbt$0$0 in fabric-data-attachment-api-v1.mixins.json:AttachmentTargetsMixin from mod fabric-data-attachment-api-v1
+[23:05:30] [main/INFO]: Mixing EntityMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_1297
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_syncChange$0(Lnet/fabricmc/fabric/api/attachment/v1/AttachmentSyncPredicate;Lnet/fabricmc/fabric/impl/attachment/sync/s2c/AttachmentSyncPayloadS2C;Lnet/minecraft/class_3222;)V to mdb9de00$fabric-data-attachment-api-v1$lambda$fabric_syncChange$0$1 in fabric-data-attachment-api-v1.mixins.json:EntityMixin from mod fabric-data-attachment-api-v1
+[23:05:30] [main/INFO]: Mixing EntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1297
+[23:05:30] [main/WARN]: fabric-entity-events-v1.mixins.json:EntityMixin from mod fabric-entity-events-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing PlayerEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1657
+[23:05:30] [main/INFO]: Mixing elytra.PlayerEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1657
+[23:05:30] [main/INFO]: Mixing LivingEntityMixin from fabric-block-api-v1.mixins.json into net.minecraft.class_1309
+[23:05:30] [main/INFO]: Mixing LivingEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1309
+[23:05:30] [main/INFO]: Mixing elytra.LivingEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1309
+[23:05:30] [main/INFO]: Mixing LivingEntityMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_1309
+[23:05:30] [main/INFO]: Mixing LivingEntityMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_1309
+[23:05:30] [main/WARN]: fabric-lifecycle-events-v1.mixins.json:LivingEntityMixin from mod fabric-lifecycle-events-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing AttachmentTargetsMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_1937
+[23:05:30] [main/INFO]: Mixing WorldMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_1937
+[23:05:30] [main/INFO]: Mixing WorldMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_1937
+[23:05:30] [main/INFO]: Mixing WorldViewMixin from fabric-block-view-api-v2.mixins.json into net.minecraft.class_4538
+[23:05:30] [main/INFO]: Mixing WorldViewMixin from fabric-rendering-data-attachment-v1.mixins.json into net.minecraft.class_4538
+[23:05:30] [main/WARN]: fabric-rendering-data-attachment-v1.mixins.json:WorldViewMixin from mod fabric-rendering-data-attachment-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing ServerWorldMixin from fabric-api-lookup-api-v1.mixins.json into net.minecraft.class_3218
+[23:05:30] [main/WARN]: fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_invalidateCache$5(Ljava/util/Map$Entry;)Z to mdb9de00$fabric-api-lookup-api-v1$lambda$fabric_invalidateCache$5$0 in fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_invalidateCache$4(Ljava/lang/ref/WeakReference;)Z to mdb9de00$fabric-api-lookup-api-v1$lambda$fabric_invalidateCache$4$1 in fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_invalidateCache$3(Ljava/lang/ref/WeakReference;)V to mdb9de00$fabric-api-lookup-api-v1$lambda$fabric_invalidateCache$3$2 in fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_invalidateCache$2(Ljava/lang/ref/WeakReference;)Z to mdb9de00$fabric-api-lookup-api-v1$lambda$fabric_invalidateCache$2$3 in fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_registerCache$1(Ljava/lang/ref/WeakReference;)Z to mdb9de00$fabric-api-lookup-api-v1$lambda$fabric_registerCache$1$4 in fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_registerCache$0(Lnet/minecraft/class_2338;)Ljava/util/List; to mdb9de00$fabric-api-lookup-api-v1$lambda$fabric_registerCache$0$5 in fabric-api-lookup-api-v1.mixins.json:ServerWorldMixin from mod fabric-api-lookup-api-v1
+[23:05:30] [main/INFO]: Mixing ServerWorldMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_3218
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_syncChange$2(Lnet/fabricmc/fabric/api/attachment/v1/AttachmentType;Lnet/fabricmc/fabric/impl/attachment/sync/s2c/AttachmentSyncPayloadS2C;Lnet/minecraft/class_3222;)V to mdb9de00$fabric-data-attachment-api-v1$lambda$fabric_syncChange$2$6 in fabric-data-attachment-api-v1.mixins.json:ServerWorldMixin from mod fabric-data-attachment-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$createAttachmentsPersistentState$1(Lnet/minecraft/class_3218;Lnet/minecraft/class_2487;Lnet/minecraft/class_7225$class_7874;)Lnet/fabricmc/fabric/impl/attachment/AttachmentPersistentState; to mdb9de00$fabric-data-attachment-api-v1$lambda$createAttachmentsPersistentState$1$7 in fabric-data-attachment-api-v1.mixins.json:ServerWorldMixin from mod fabric-data-attachment-api-v1
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$createAttachmentsPersistentState$0(Lnet/minecraft/class_3218;)Lnet/fabricmc/fabric/impl/attachment/AttachmentPersistentState; to mdb9de00$fabric-data-attachment-api-v1$lambda$createAttachmentsPersistentState$0$8 in fabric-data-attachment-api-v1.mixins.json:ServerWorldMixin from mod fabric-data-attachment-api-v1
+[23:05:30] [main/INFO]: Mixing ServerWorldMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_3218
+[23:05:30] [main/INFO]: Mixing AbstractBlockSettingsAccessor from fabric-object-builder-v1.mixins.json into net.minecraft.class_4970$class_2251
+[23:05:30] [main/INFO]: Mixing IdListMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2361
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_remapIds$0(Lit/unimi/dsi/fastutil/ints/Int2IntMap;Ljava/lang/Object;Ljava/lang/Integer;)Ljava/lang/Integer; to mdb9de00$fabric-registry-sync-v0$lambda$fabric_remapIds$0$0 in fabric-registry-sync-v0.mixins.json:IdListMixin from mod fabric-registry-sync-v0
+[23:05:30] [main/INFO]: Mixing DetectorRailBlockMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_2313
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$getCustomComparatorOutput$0(Lnet/minecraft/class_1297;)Z to mdb9de00$fabric-object-builder-api-v1$lambda$getCustomComparatorOutput$0$0 in fabric-object-builder-v1.mixins.json:DetectorRailBlockMixin from mod fabric-object-builder-api-v1
+[23:05:30] [main/INFO]: Mixing DropperBlockMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_2325
+[23:05:30] [main/WARN]: fabric-transfer-api-v1.mixins.json:DropperBlockMixin from mod fabric-transfer-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$hookDispense$0(Lnet/fabricmc/fabric/api/transfer/v1/item/ItemVariant;)Z to mdb9de00$fabric-transfer-api-v1$lambda$hookDispense$0$0 in fabric-transfer-api-v1.mixins.json:DropperBlockMixin from mod fabric-transfer-api-v1
+[23:05:30] [main/INFO]: Mixing OxidizableMixin from fabric-content-registries-v0.mixins.json into net.minecraft.class_5955
+[23:05:30] [main/INFO]: Mixing CrafterBlockMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_8886
+[23:05:30] [main/INFO]: Mixing BlockStateMixin from fabric-block-api-v1.mixins.json into net.minecraft.class_2680
+[23:05:30] [main/INFO]: Mixing EntityTypeMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_1299
+[23:05:30] [main/INFO]: Mixing FluidMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_3611
+[23:05:30] [main/INFO]: Mixing ComponentMapBuilderMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_9323$class_9324
+[23:05:30] [main/INFO]: Mixing BlockEntityMixin from fabric-block-view-api-v2.mixins.json into net.minecraft.class_2586
+[23:05:30] [main/INFO]: Mixing AttachmentTargetsMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2586
+[23:05:30] [main/INFO]: Mixing BlockEntityMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2586
+[23:05:30] [main/INFO]: Renaming synthetic method lambda$fabric_syncChange$0(Lnet/fabricmc/fabric/api/attachment/v1/AttachmentType;Lnet/fabricmc/fabric/impl/attachment/sync/s2c/AttachmentSyncPayloadS2C;Lnet/minecraft/class_3222;)V to mdb9de00$fabric-data-attachment-api-v1$lambda$fabric_syncChange$0$0 in fabric-data-attachment-api-v1.mixins.json:BlockEntityMixin from mod fabric-data-attachment-api-v1
+[23:05:30] [main/INFO]: Mixing BlockEntityMixin from fabric-rendering-data-attachment-v1.mixins.json into net.minecraft.class_2586
+[23:05:30] [main/INFO]: Mixing LockableContainerBlockEntityMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_2624
+[23:05:30] [main/INFO]: Mixing NamedScreenHandlerFactoryMixin from fabric-screen-handler-api-v1.mixins.json into net.minecraft.class_3908
+[23:05:30] [main/WARN]: fabric-screen-handler-api-v1.mixins.json:NamedScreenHandlerFactoryMixin from mod fabric-screen-handler-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:30] [main/INFO]: Mixing MobMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1308
+[23:05:30] [main/INFO]: Mixing MobMixin from chunkloadingblock.mixins.json into net.minecraft.class_1308
+[23:05:30] [main/INFO]: Mixing MobEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1308
+[23:05:30] [main/INFO]: Mixing ChiseledBookshelfBlockEntityMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_7716
+[23:05:30] [main/WARN]: @Shadow target fabric-transfer-api-v1.mixins.json:ChiseledBookshelfBlockEntityMixin from mod fabric-transfer-api-v1::field_41314 is final but shadow is not decorated with @Final
+[23:05:31] [main/INFO]: Mixing BlockEntityTypeAccessor from fabric-api-lookup-api-v1.mixins.json into net.minecraft.class_2591
+[23:05:31] [main/INFO]: Mixing BlockEntityTypeMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_2591
+[23:05:31] [main/WARN]: Write access to @Mutable @Final field field_19315:Ljava/util/Set; in fabric-object-builder-v1.mixins.json:BlockEntityTypeMixin from mod fabric-object-builder-api-v1::handler$zgj000$fabric-object-builder-api-v1$mutableBlocks
+[23:05:31] [main/INFO]: Mixing AbstractFurnaceBlockEntityMixin from fabric-content-registries-v0.mixins.json into net.minecraft.class_2609
+[23:05:31] [main/INFO]: Mixing AbstractFurnaceBlockEntityMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_2609
+[23:05:31] [main/INFO]: Mixing AbstractFurnaceBlockEntityMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_2609
+[23:05:31] [main/INFO]: Mixing JukeboxBlockEntityMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_2619
+[23:05:31] [main/INFO]: Mixing BrewingStandBlockEntityMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_2589
+[23:05:31] [main/INFO]: Mixing ItemStackMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_1799
+[23:05:31] [main/INFO]: Renaming synthetic method lambda$hookDamage$0(Lorg/apache/commons/lang3/mutable/MutableBoolean;Ljava/util/function/Consumer;)V to mdb9de00$fabric-item-api-v1$lambda$hookDamage$0$0 in fabric-item-api-v1.mixins.json:ItemStackMixin from mod fabric-item-api-v1
+[23:05:31] [main/INFO]: Mixing AnvilScreenHandlerMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_1706
+[23:05:31] [main/INFO]: Mixing HopperBlockEntityMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_2614
+[23:05:31] [main/INFO]: Renaming synthetic method lambda$hookExtract$1(Lnet/fabricmc/fabric/api/transfer/v1/item/ItemVariant;)Z to mdb9de00$fabric-transfer-api-v1$lambda$hookExtract$1$0 in fabric-transfer-api-v1.mixins.json:HopperBlockEntityMixin from mod fabric-transfer-api-v1
+[23:05:31] [main/INFO]: Renaming synthetic method lambda$hookInsert$0(Lnet/fabricmc/fabric/api/transfer/v1/item/ItemVariant;)Z to mdb9de00$fabric-transfer-api-v1$lambda$hookInsert$0$1 in fabric-transfer-api-v1.mixins.json:HopperBlockEntityMixin from mod fabric-transfer-api-v1
+[23:05:31] [main/INFO]: Mixing BannerBlockEntityMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2573
+[23:05:31] [main/INFO]: Mixing TadpoleEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_7110
+[23:05:32] [main/INFO]: Mixing ItemAccessor from fabric-item-api-v1.mixins.json into net.minecraft.class_1792
+[23:05:32] [main/INFO]: Mixing ItemMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_1792
+[23:05:32] [main/INFO]: Mixing ItemMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_1792
+[23:05:32] [main/INFO]: Mixing ShovelItemAccessor from fabric-content-registries-v0.mixins.json into net.minecraft.class_1821
+[23:05:32] [main/INFO]: Renaming @Accessor method getPathStates()Ljava/util/Map; to getPathStates$fabric-content-registries-v0_$md$b9de00$0 in fabric-content-registries-v0.mixins.json:ShovelItemAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Mixing AxeItemAccessor from fabric-content-registries-v0.mixins.json into net.minecraft.class_1743
+[23:05:32] [main/INFO]: Renaming @Accessor method getStrippedBlocks()Ljava/util/Map; to getStrippedBlocks$fabric-content-registries-v0_$md$b9de00$0 in fabric-content-registries-v0.mixins.json:AxeItemAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Renaming @Accessor method setStrippedBlocks(Ljava/util/Map;)V to setStrippedBlocks$fabric-content-registries-v0_$md$b9de00$1 in fabric-content-registries-v0.mixins.json:AxeItemAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Mixing HoeItemAccessor from fabric-content-registries-v0.mixins.json into net.minecraft.class_1794
+[23:05:32] [main/INFO]: Renaming @Accessor method getTillingActions()Ljava/util/Map; to getTillingActions$fabric-content-registries-v0_$md$b9de00$0 in fabric-content-registries-v0.mixins.json:HoeItemAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Mixing BucketItemAccessor from fabric-transfer-api-v1.mixins.json into net.minecraft.class_1755
+[23:05:32] [main/INFO]: Mixing BucketItemMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_1755
+[23:05:32] [main/INFO]: Mixing HoneycombItemMixin from fabric-content-registries-v0.mixins.json into net.minecraft.class_5953
+[23:05:32] [main/INFO]: Mixing ItemSettingsMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_1792$class_1793
+[23:05:32] [main/INFO]: Mixing TagKeyMixin from fabric-convention-tags-api-v2.mixins.json into net.minecraft.class_6862
+[23:05:32] [main/WARN]: fabric-convention-tags-api-v2.mixins.json:TagKeyMixin from mod fabric-convention-tags-v2: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:32] [main/INFO]: Mixing BundleContentsComponentAccessor from fabric-transfer-api-v1.mixins.json into net.minecraft.class_9276
+[23:05:32] [main/INFO]: Renaming @Invoker method getOccupancy(Lnet/minecraft/class_1799;)Lorg/apache/commons/lang3/math/Fraction; to getOccupancy$fabric-transfer-api-v1_$md$b9de00$0 in fabric-transfer-api-v1.mixins.json:BundleContentsComponentAccessor from mod fabric-transfer-api-v1
+[23:05:32] [main/INFO]: Mixing AttachmentTargetsMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2791
+[23:05:32] [main/INFO]: Mixing ChunkMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2791
+[23:05:32] [main/INFO]: Mixing WorldChunkMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2818
+[23:05:32] [main/INFO]: Renaming synthetic method lambda$fabric_syncChange$0(Lnet/fabricmc/fabric/api/attachment/v1/AttachmentType;Lnet/fabricmc/fabric/impl/attachment/sync/s2c/AttachmentSyncPayloadS2C;Lnet/minecraft/class_3222;)V to mdb9de00$fabric-data-attachment-api-v1$lambda$fabric_syncChange$0$0 in fabric-data-attachment-api-v1.mixins.json:WorldChunkMixin from mod fabric-data-attachment-api-v1
+[23:05:32] [main/INFO]: Mixing server.WorldChunkMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_2818
+[23:05:32] [main/INFO]: Mixing ContainerComponentAccessor from fabric-transfer-api-v1.mixins.json into net.minecraft.class_9288
+[23:05:32] [main/INFO]: Mixing MobCategoryMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1311
+[23:05:32] [main/INFO]: Mixing EntityTypeBuilderMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_1299$class_1300
+[23:05:32] [main/INFO]: Mixing TaggedChoiceMixin from fabric-dimensions-v1.mixins.json into com.mojang.datafixers.types.templates.TaggedChoice
+[23:05:32] [main/WARN]: fabric-dimensions-v1.mixins.json:TaggedChoiceMixin from mod fabric-dimensions-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:32] [main/INFO]: Mixing TaggedChoiceTypeMixin from fabric-dimensions-v1.mixins.json into com.mojang.datafixers.types.templates.TaggedChoice$TaggedChoiceType
+[23:05:32] [main/INFO]: Mixing Schema2832Mixin from fabric-dimensions-v1.mixins.json into net.minecraft.class_6640
+[23:05:32] [main/INFO]: Mixing ServerPlayerEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_3222
+[23:05:32] [main/INFO]: Mixing ServerPlayerEntityMixin from fabric-events-interaction-v0.mixins.json into net.minecraft.class_3222
+[23:05:32] [main/WARN]: fabric-events-interaction-v0.mixins.json:ServerPlayerEntityMixin from mod fabric-events-interaction-v0: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:32] [main/INFO]: Mixing ServerPlayerEntityMixin from fabric-screen-handler-api-v1.mixins.json into net.minecraft.class_3222
+[23:05:32] [main/INFO]: Mixing MooshroomEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1438
+[23:05:32] [main/INFO]: Mixing PigEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1452
+[23:05:32] [main/INFO]: Mixing VillagerEntityAccessor from fabric-content-registries-v0.mixins.json into net.minecraft.class_1646
+[23:05:32] [main/INFO]: Renaming @Accessor method fabric_setItemFoodValues(Ljava/util/Map;)V to fabric_setItemFoodValues$fabric-content-registries-v0_$md$b9de00$0 in fabric-content-registries-v0.mixins.json:VillagerEntityAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Renaming @Accessor method fabric_setGatherableItems(Ljava/util/Set;)V to fabric_setGatherableItems$fabric-content-registries-v0_$md$b9de00$1 in fabric-content-registries-v0.mixins.json:VillagerEntityAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Renaming @Accessor method fabric_getGatherableItems()Ljava/util/Set; to fabric_getGatherableItems$fabric-content-registries-v0_$md$b9de00$2 in fabric-content-registries-v0.mixins.json:VillagerEntityAccessor from mod fabric-content-registries-v0
+[23:05:32] [main/INFO]: Mixing VillagerEntityMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_1646
+[23:05:32] [main/INFO]: Mixing ingredient.IngredientMixin from fabric-recipe-api-v1.mixins.json into net.minecraft.class_1856
+[23:05:32] [main/WARN]: fabric-recipe-api-v1.mixins.json:ingredient.IngredientMixin from mod fabric-recipe-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:32] [main/INFO]: Renaming synthetic method lambda$injectCodec$3(Lnet/minecraft/class_1856;)Lcom/mojang/datafixers/util/Either; to mdb9de00$fabric-recipe-api-v1$lambda$injectCodec$3$0 in fabric-recipe-api-v1.mixins.json:ingredient.IngredientMixin from mod fabric-recipe-api-v1
+[23:05:32] [main/INFO]: Renaming synthetic method lambda$injectCodec$2(Lcom/mojang/datafixers/util/Either;)Lnet/minecraft/class_1856; to mdb9de00$fabric-recipe-api-v1$lambda$injectCodec$2$1 in fabric-recipe-api-v1.mixins.json:ingredient.IngredientMixin from mod fabric-recipe-api-v1
+[23:05:32] [main/INFO]: Renaming synthetic method lambda$injectCodec$1(Lnet/minecraft/class_1856;)Lnet/minecraft/class_1856; to mdb9de00$fabric-recipe-api-v1$lambda$injectCodec$1$2 in fabric-recipe-api-v1.mixins.json:ingredient.IngredientMixin from mod fabric-recipe-api-v1
+[23:05:32] [main/INFO]: Renaming synthetic method lambda$injectCodec$0(ZLnet/fabricmc/fabric/api/recipe/v1/ingredient/CustomIngredientSerializer;)Lcom/mojang/serialization/MapCodec; to mdb9de00$fabric-recipe-api-v1$lambda$injectCodec$0$3 in fabric-recipe-api-v1.mixins.json:ingredient.IngredientMixin from mod fabric-recipe-api-v1
+[23:05:33] [main/INFO]: Mixing EntitySelectorOptionsAccessor from fabric-command-api-v2.mixins.json into net.minecraft.class_2306
+[23:05:33] [main/INFO]: Renaming @Invoker method callPutOption(Ljava/lang/String;Lnet/minecraft/class_2306$class_2307;Ljava/util/function/Predicate;Lnet/minecraft/class_2561;)V to callPutOption$fabric-command-api-v2_$md$b9de00$0 in fabric-command-api-v2.mixins.json:EntitySelectorOptionsAccessor from mod fabric-command-api-v2
+[23:05:33] [main/INFO]: Mixing EntitySelectorReaderMixin from fabric-command-api-v2.mixins.json into net.minecraft.class_2303
+[23:05:33] [main/INFO]: Mixing BlockEntityTypeBuilderMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_2591$class_2592
+[23:05:33] [main/INFO]: Mixing SimpleInventoryMixin from fabric-transfer-api-v1.mixins.json into net.minecraft.class_1277
+[23:05:33] [main/INFO]: Mixing RecipeMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_1860
+[23:05:33] [main/INFO]: Mixing ingredient.ShapelessRecipeMixin from fabric-recipe-api-v1.mixins.json into net.minecraft.class_1867
+[23:05:33] [main/INFO]: Mixing EnchantRandomlyLootFunctionMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_109
+[23:05:33] [main/INFO]: Mixing LootTableAccessor from fabric-loot-api-v3.mixins.json into net.minecraft.class_52
+[23:05:33] [main/WARN]: fabric-loot-api-v3.mixins.json:LootTableAccessor from mod fabric-loot-api-v3: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:33] [main/INFO]: Mixing LootPoolAccessor from fabric-loot-api-v3.mixins.json into net.minecraft.class_55
+[23:05:33] [main/INFO]: Mixing BiomeSourceMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_1966
+[23:05:33] [main/WARN]: fabric-biome-api-v1.mixins.json:BiomeSourceMixin from mod fabric-biome-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:33] [main/INFO]: Mixing MultiNoiseBiomeSourceMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_4766
+[23:05:33] [main/INFO]: Mixing NetherBiomePresetMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_8197$class_5305$1
+[23:05:33] [main/INFO]: Mixing TheEndBiomeSourceMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_2169
+[23:05:33] [main/INFO]: Renaming synthetic method lambda$init$1(Lnet/minecraft/class_7871;)Lnet/fabricmc/fabric/impl/biome/TheEndBiomeData$Overrides; to mdb9de00$fabric-biome-api-v1$lambda$init$1$0 in fabric-biome-api-v1.mixins.json:TheEndBiomeSourceMixin from mod fabric-biome-api-v1
+[23:05:33] [main/INFO]: Renaming synthetic method lambda$modifyCodec$0(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App; to mdb9de00$fabric-biome-api-v1$lambda$modifyCodec$0$1 in fabric-biome-api-v1.mixins.json:TheEndBiomeSourceMixin from mod fabric-biome-api-v1
+[23:05:33] [main/WARN]: Write access to @Mutable @Final field field_24730:Lcom/mojang/serialization/MapCodec; in fabric-biome-api-v1.mixins.json:TheEndBiomeSourceMixin from mod fabric-biome-api-v1::handler$zzl000$fabric-biome-api-v1$modifyCodec
+[23:05:33] [main/INFO]: Mixing DebugChunkGeneratorAccessor from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2891
+[23:05:33] [main/INFO]: Renaming @Accessor method setBLOCK_STATES(Ljava/util/List;)V to setBLOCK_STATES$fabric-registry-sync-v0_$md$b9de00$0 in fabric-registry-sync-v0.mixins.json:DebugChunkGeneratorAccessor from mod fabric-registry-sync-v0
+[23:05:33] [main/INFO]: Renaming @Accessor method setX_SIDE_LENGTH(I)V to setX_SIDE_LENGTH$fabric-registry-sync-v0_$md$b9de00$1 in fabric-registry-sync-v0.mixins.json:DebugChunkGeneratorAccessor from mod fabric-registry-sync-v0
+[23:05:33] [main/INFO]: Renaming @Accessor method setZ_SIDE_LENGTH(I)V to setZ_SIDE_LENGTH$fabric-registry-sync-v0_$md$b9de00$2 in fabric-registry-sync-v0.mixins.json:DebugChunkGeneratorAccessor from mod fabric-registry-sync-v0
+[23:05:33] [main/INFO]: Mixing DefaultAttributeRegistryAccessor from fabric-object-builder-v1.mixins.json into net.minecraft.class_5135
+[23:05:33] [main/INFO]: Renaming @Accessor method getRegistry()Ljava/util/Map; to getRegistry$fabric-object-builder-api-v1_$md$b9de00$0 in fabric-object-builder-v1.mixins.json:DefaultAttributeRegistryAccessor from mod fabric-object-builder-api-v1
+[23:05:33] [main/INFO]: Mixing DefaultAttributeRegistryMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_5135
+[23:05:33] [main/WARN]: Write access to @Mutable @Final field field_23730:Ljava/util/Map; in fabric-object-builder-v1.mixins.json:DefaultAttributeRegistryMixin from mod fabric-object-builder-api-v1::handler$zgk000$fabric-object-builder-api-v1$injectAttributes
+[23:05:33] [main/INFO]: [AdjustableMobSpawning] config=.\config\adjustablemobspawning.json rustCoreLoaded=true (loaded)
+[23:05:33] [main/INFO]: Mixing modification.MinecraftServerMixin from fabric-biome-api-v1.mixins.json into net.minecraft.server.MinecraftServer
+[23:05:33] [main/INFO]: Mixing MinecraftServerMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.server.MinecraftServer
+[23:05:33] [main/INFO]: Renaming synthetic method lambda$endResourceReload$0(Ljava/lang/Void;Ljava/lang/Throwable;)Ljava/lang/Void; to mdb9de00$fabric-lifecycle-events-v1$lambda$endResourceReload$0$0 in fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric-lifecycle-events-v1
+[23:05:33] [main/INFO]: Mixing MinecraftServerMixin from fabric-message-api-v1.mixins.json into net.minecraft.server.MinecraftServer
+[23:05:33] [main/WARN]: fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric-message-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:33] [main/INFO]: Renaming synthetic method lambda$onGetChatDecorator$0(Lnet/minecraft/class_3222;Lnet/minecraft/class_2561;)Lnet/minecraft/class_2561; to mdb9de00$fabric-message-api-v1$lambda$onGetChatDecorator$0$1 in fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric-message-api-v1
+[23:05:33] [main/INFO]: Mixing MinecraftServerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.server.MinecraftServer
+[23:05:33] [main/WARN]: fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric-resource-loader-v0: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:33] [main/INFO]: Renaming synthetic method lambda$init$0(Lnet/minecraft/class_3262;)Ljava/util/stream/Stream; to mdb9de00$fabric-resource-loader-v0$lambda$init$0$2 in fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric-resource-loader-v0
+[23:05:33] [main/INFO]: Mixing ServerConfigurationNetworkHandlerMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_8610
+[23:05:33] [main/INFO]: Mixing ServerConfigurationNetworkHandlerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_8610
+[23:05:33] [main/INFO]: Mixing ServerCommonNetworkHandlerMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_8609
+[23:05:33] [main/INFO]: Mixing accessor.ServerCommonNetworkHandlerAccessor from fabric-networking-api-v1.mixins.json into net.minecraft.class_8609
+[23:05:33] [main/INFO]: Mixing CustomPayloadS2CPacketAccessor from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2817
+[23:05:33] [main/INFO]: Mixing CustomPayloadC2SPacketMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_2817
+[23:05:33] [main/INFO]: Renaming synthetic method lambda$wrapCodec$0(Lnet/minecraft/class_2540;Lnet/minecraft/class_2960;)Lnet/minecraft/class_8710$class_9155; to mdb9de00$fabric-networking-api-v1$lambda$wrapCodec$0$0 in fabric-networking-api-v1.mixins.json:CustomPayloadC2SPacketMixin from mod fabric-networking-api-v1
+[23:05:33] [main/INFO]: Mixing CustomPayloadPacketCodecMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_8710$1
+[23:05:33] [main/INFO]: Mixing ServerPlayNetworkHandlerMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_3244
+[23:05:33] [main/INFO]: Mixing LootTableBuilderMixin from fabric-loot-api-v2.mixins.json into net.minecraft.class_52$class_53
+[23:05:33] [main/WARN]: fabric-loot-api-v2.mixins.json:LootTableBuilderMixin from mod fabric-loot-api-v2: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:33] [main/INFO]: Mixing LootTableBuilderMixin from fabric-loot-api-v3.mixins.json into net.minecraft.class_52$class_53
+[23:05:33] [main/WARN]: Write access to @Mutable @Final field field_949:Lcom/google/common/collect/ImmutableList$Builder; in fabric-loot-api-v3.mixins.json:LootTableBuilderMixin from mod fabric-loot-api-v3::modifyPools
+[23:05:34] [main/INFO]: Mixing ServerPropertiesHandlerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_3806
+[23:05:34] [main/INFO]: Mixing ResourcePackProfileMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_3288
+[23:05:34] [main/WARN]: fabric-resource-conditions-api-v1.mixins.json:ResourcePackProfileMixin from mod fabric-resource-conditions-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:34] [main/INFO]: Mixing ResourcePackProfileMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_3288
+[23:05:34] [main/INFO]: Renaming synthetic method lambda$static$0(Ljava/util/Set;)Z to mdb9de00$fabric-resource-loader-v0$lambda$static$0$0 in fabric-resource-loader-v0.mixins.json:ResourcePackProfileMixin from mod fabric-resource-loader-v0
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 6 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 13 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 28 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 47 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 60 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 67 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 73 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 80 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 120 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 131 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/WARN]: @At("STORE" implicit List) has invalid IMPLICIT discriminator for opcode 143 in net/minecraft/class_3288::method_45274(Lnet/minecraft/class_9224;Lnet/minecraft/class_3288$class_7680;I)Lnet/minecraft/class_3288$class_7679;: Found 0 candidate variables but exactly 1 is required.
+[23:05:34] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[23:05:34] [main/INFO]: Mixing GameRulesAccessor from fabric-game-rule-api-v1.mixins.json into net.minecraft.class_1928
+[23:05:34] [main/WARN]: fabric-game-rule-api-v1.mixins.json:GameRulesAccessor from mod fabric-game-rule-api-v1: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)
+[23:05:34] [main/INFO]: Renaming @Invoker method callRegister(Ljava/lang/String;Lnet/minecraft/class_1928$class_5198;Lnet/minecraft/class_1928$class_4314;)Lnet/minecraft/class_1928$class_4313; to callRegister$fabric-game-rule-api-v1_$md$b9de00$0 in fabric-game-rule-api-v1.mixins.json:GameRulesAccessor from mod fabric-game-rule-api-v1
+[23:05:34] [main/INFO]: Renaming @Accessor method getRuleTypes()Ljava/util/Map; to getRuleTypes$fabric-game-rule-api-v1_$md$b9de00$1 in fabric-game-rule-api-v1.mixins.json:GameRulesAccessor from mod fabric-game-rule-api-v1
+[23:05:34] [main/INFO]: Mixing GameRulesKeyMixin from fabric-game-rule-api-v1.mixins.json into net.minecraft.class_1928$class_4313
+[23:05:34] [main/INFO]: Mixing GameRulesBooleanRuleAccessor from fabric-game-rule-api-v1.mixins.json into net.minecraft.class_1928$class_4310
+[23:05:34] [main/INFO]: Renaming @Invoker method invokeCreate(ZLjava/util/function/BiConsumer;)Lnet/minecraft/class_1928$class_4314; to invokeCreate$fabric-game-rule-api-v1_$md$b9de00$0 in fabric-game-rule-api-v1.mixins.json:GameRulesBooleanRuleAccessor from mod fabric-game-rule-api-v1
+[23:05:34] [main/INFO]: Mixing GameRulesIntRuleAccessor from fabric-game-rule-api-v1.mixins.json into net.minecraft.class_1928$class_4312
+[23:05:34] [main/INFO]: Mixing ResourcePackManagerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_3283
+[23:05:34] [main/INFO]: Renaming synthetic method lambda$handleAutoDisable$0(Ljava/util/Set;Lnet/minecraft/class_3288;)Z to mdb9de00$fabric-resource-loader-v0$lambda$handleAutoDisable$0$0 in fabric-resource-loader-v0.mixins.json:ResourcePackManagerMixin from mod fabric-resource-loader-v0
+[23:05:34] [main/WARN]: Write access to @Mutable @Final field field_14227:Ljava/util/Set; in fabric-resource-loader-v0.mixins.json:ResourcePackManagerMixin from mod fabric-resource-loader-v0::handler$zih000$fabric-resource-loader-v0$construct
+[23:05:34] [main/INFO]: Mixing DataPackContentsMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_5350
+[23:05:34] [main/INFO]: Mixing DataPackContentsMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_5350
+[23:05:34] [main/INFO]: Mixing SaveLoadingMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_7237
+[23:05:34] [main/INFO]: Mixing ServerPlayerInteractionManagerMixin from fabric-events-interaction-v0.mixins.json into net.minecraft.class_3225
+[23:05:34] [main/INFO]: Mixing LifecycledResourceManagerImplMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_6861
+[23:05:34] [main/INFO]: Mixing modification.DynamicRegistryManagerImmutableImplMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_5455$class_6891
+[23:05:34] [main/INFO]: Mixing RegistryLoaderMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_7655
+[23:05:34] [main/INFO]: Mixing RegistryLoaderMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_7655
+[23:05:34] [main/INFO]: Renaming synthetic method lambda$static$0()Ljava/lang/Boolean; to mdb9de00$fabric-registry-sync-v0$lambda$static$0$0 in fabric-registry-sync-v0.mixins.json:RegistryLoaderMixin from mod fabric-registry-sync-v0
+[23:05:34] [main/INFO]: Mixing RegistryLoaderMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_7655
+[23:05:34] [main/INFO]: Mixing ResourceMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_3298
+[23:05:34] [main/INFO]: Mixing EnchantmentBuilderAccessor from fabric-item-api-v1.mixins.json into net.minecraft.class_1887$class_9700
+[23:05:34] [main/INFO]: Mixing DimensionOptionsRegistryHolderMixin from fabric-dimensions-v1.mixins.json into net.minecraft.class_7723
+[23:05:34] [main/INFO]: Mixing ReloadableRegistriesMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_9383
+[23:05:34] [main/INFO]: Mixing ReloadableRegistriesMixin from fabric-loot-api-v3.mixins.json into net.minecraft.class_9383
+[23:05:34] [main/INFO]: Renaming synthetic method lambda$modifyLootTable$1(Lnet/minecraft/class_2960;Lnet/minecraft/class_6903;Ljava/lang/Object;)Ljava/lang/Object; to mdb9de00$fabric-loot-api-v3$lambda$modifyLootTable$1$0 in fabric-loot-api-v3.mixins.json:ReloadableRegistriesMixin from mod fabric-loot-api-v3
+[23:05:34] [main/INFO]: Renaming synthetic method lambda$removeOps$0(Lnet/minecraft/class_6903;Ljava/util/List;)Ljava/util/List; to mdb9de00$fabric-loot-api-v3$lambda$removeOps$0$1 in fabric-loot-api-v3.mixins.json:ReloadableRegistriesMixin from mod fabric-loot-api-v3
+[23:05:34] [Worker-Main-1/INFO]: Mixing JsonDataLoaderMixin from fabric-loot-api-v3.mixins.json into net.minecraft.class_4309
+[23:05:34] [Worker-Main-1/INFO]: Mixing JsonDataLoaderMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_4309
+[23:05:34] [Worker-Main-1/INFO]: Mixing SinglePreparationResourceReloaderMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_4080
+[23:05:34] [Worker-Main-3/INFO]: Mixing RecipeManagerMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_1863
+[23:05:34] [Worker-Main-3/INFO]: Mixing KeyedResourceReloadListenerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_1863
+[23:05:34] [Worker-Main-3/INFO]: Mixing TagManagerLoaderMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_3505
+[23:05:34] [Worker-Main-3/INFO]: Mixing KeyedResourceReloadListenerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_3505
+[23:05:34] [Worker-Main-3/INFO]: Mixing CommandManagerMixin from fabric-command-api-v2.mixins.json into net.minecraft.class_2170
+[23:05:34] [Worker-Main-3/INFO]: Mixing CommandManagerMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_2170
+[23:05:34] [Worker-Main-3/INFO]: Mixing DatapackCommandMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_3027
+[23:05:34] [Worker-Main-3/INFO]: Renaming synthetic method lambda$filterDisabledPackSuggestions$2(Lnet/minecraft/class_3288;)Z to mdb9de00$fabric-resource-loader-v0$lambda$filterDisabledPackSuggestions$2$0 in fabric-resource-loader-v0.mixins.json:DatapackCommandMixin from mod fabric-resource-loader-v0
+[23:05:34] [Worker-Main-3/INFO]: Renaming synthetic method lambda$filterEnabledPackSuggestions$1(Lnet/minecraft/class_3288;)Z to mdb9de00$fabric-resource-loader-v0$lambda$filterEnabledPackSuggestions$1$1 in fabric-resource-loader-v0.mixins.json:DatapackCommandMixin from mod fabric-resource-loader-v0
+[23:05:34] [Worker-Main-3/INFO]: Renaming synthetic method lambda$static$0(Ljava/lang/Object;)Lcom/mojang/brigadier/Message; to mdb9de00$fabric-resource-loader-v0$lambda$static$0$2 in fabric-resource-loader-v0.mixins.json:DatapackCommandMixin from mod fabric-resource-loader-v0
+[23:05:34] [Worker-Main-3/INFO]: Mixing EnchantCommandMixin from fabric-item-api-v1.mixins.json into net.minecraft.class_3048
+[23:05:34] [Worker-Main-3/INFO]: Mixing GameRuleCommandAccessor from fabric-game-rule-api-v1.mixins.json into net.minecraft.class_3065
+[23:05:34] [Worker-Main-3/INFO]: Renaming @Invoker method invokeExecuteSet(Lcom/mojang/brigadier/context/CommandContext;Lnet/minecraft/class_1928$class_4313;)I to invokeExecuteSet$fabric-game-rule-api-v1_$md$b9de00$0 in fabric-game-rule-api-v1.mixins.json:GameRuleCommandAccessor from mod fabric-game-rule-api-v1
+[23:05:34] [Worker-Main-3/INFO]: Renaming @Invoker method invokeExecuteQuery(Lnet/minecraft/class_2168;Lnet/minecraft/class_1928$class_4313;)I to invokeExecuteQuery$fabric-game-rule-api-v1_$md$b9de00$1 in fabric-game-rule-api-v1.mixins.json:GameRuleCommandAccessor from mod fabric-game-rule-api-v1
+[23:05:34] [Worker-Main-3/INFO]: Mixing GameRuleCommandVisitorMixin from fabric-game-rule-api-v1.mixins.json into net.minecraft.class_3065$1
+[23:05:34] [Worker-Main-3/INFO]: Mixing HelpCommandAccessor from fabric-command-api-v2.mixins.json into net.minecraft.class_3069
+[23:05:34] [Worker-Main-3/INFO]: Renaming @Accessor method getFailedException()Lcom/mojang/brigadier/exceptions/SimpleCommandExceptionType; to getFailedException$fabric-command-api-v2_$md$b9de00$0 in fabric-command-api-v2.mixins.json:HelpCommandAccessor from mod fabric-command-api-v2
+[23:05:34] [Worker-Main-3/INFO]: Mixing ServerAdvancementLoaderMixin from fabric-resource-conditions-api-v1.mixins.json into net.minecraft.class_2989
+[23:05:34] [Worker-Main-3/INFO]: Mixing KeyedResourceReloadListenerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_2989
+[23:05:34] [Worker-Main-3/INFO]: Mixing KeyedResourceReloadListenerMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_5349
+[23:05:35] [Worker-Main-3/INFO]: Mixing TagGroupLoaderMixin from fabric-tag-api-v1.mixins.json into net.minecraft.class_3503
+[23:05:35] [Worker-Main-3/INFO]: Renaming synthetic method lambda$addTagRemovalReferencesToDependencyTracker$1(Ljava/util/function/BiConsumer;Lnet/minecraft/class_2960;Ljava/util/List;)V to mdb9de00$fabric-tag-api-v1$lambda$addTagRemovalReferencesToDependencyTracker$1$0 in fabric-tag-api-v1.mixins.json:TagGroupLoaderMixin from mod fabric-tag-api-v1
+[23:05:35] [Worker-Main-3/INFO]: Renaming synthetic method lambda$scopeIdAroundOrderByDependencies$0(Ljava/util/function/BiConsumer;Lnet/minecraft/class_2960;Lnet/minecraft/class_3503$class_8522;)V to mdb9de00$fabric-tag-api-v1$lambda$scopeIdAroundOrderByDependencies$0$1 in fabric-tag-api-v1.mixins.json:TagGroupLoaderMixin from mod fabric-tag-api-v1
+[23:05:35] [Worker-Main-3/INFO]: Mixing SimpleResourceReloadMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_4014
+[23:05:35] [Worker-Main-1/INFO]: Mixing TagFileMixin from fabric-tag-api-v1.mixins.json into net.minecraft.class_7475
+[23:05:35] [Worker-Main-3/INFO]: Mixing TagEntryAccessor from fabric-tag-api-v1.mixins.json into net.minecraft.class_3497
+[23:05:35] [main/INFO]: Loaded 1291 recipes
+[23:05:35] [main/INFO]: Loaded 1400 advancements
+[23:05:35] [main/INFO]: Mixing PlayerManagerMixin from fabric-entity-events-v1.mixins.json into net.minecraft.class_3324
+[23:05:35] [main/INFO]: Mixing PlayerManagerMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_3324
+[23:05:35] [main/INFO]: Mixing PlayerManagerMixin from fabric-message-api-v1.mixins.json into net.minecraft.class_3324
+[23:05:35] [main/INFO]: Mixing PlayerManagerMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_3324
+[23:05:35] [main/INFO]: Mixing BrewingRecipeRegistryBuilderMixin from fabric-content-registries-v0.mixins.json into net.minecraft.class_1845$class_9665
+[23:05:35] [main/INFO]: Applied 0 biome modifications to 0 of 64 new biomes in 1.013 ms
+[23:05:35] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[23:05:35] [Server thread/INFO]: Loading properties
+[23:05:35] [Server thread/INFO]: Default game type: SURVIVAL
+[23:05:35] [Server thread/INFO]: Generating keypair
+[23:05:35] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25577
+[23:05:35] [Server thread/INFO]: Using default channel type
+[23:05:35] [Server thread/INFO]: Mixing ClientConnectionMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2535
+[23:05:35] [Server thread/INFO]: Mixing ClientConnectionMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_2535
+[23:05:35] [Server thread/INFO]: Renaming synthetic method lambda$fabric_getPendingChannelsNames$0(Lnet/minecraft/class_2539;)Ljava/util/Collection; to mdb9de00$fabric-networking-api-v1$lambda$fabric_getPendingChannelsNames$0$0 in fabric-networking-api-v1.mixins.json:ClientConnectionMixin from mod fabric-networking-api-v1
+[23:05:35] [Server thread/INFO]: Mixing ingredient.ClientConnectionMixin from fabric-recipe-api-v1.mixins.json into net.minecraft.class_2535
+[23:05:35] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[23:05:35] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[23:05:35] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[23:05:35] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[23:05:35] [Server thread/INFO]: Preparing level "world"
+[23:05:35] [Server thread/INFO]: Mixing ServerWorldServerEntityHandlerMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_3218$class_5526
+[23:05:35] [Server thread/INFO]: Mixing PersistentStateManagerMixin from fabric-object-builder-v1.mixins.json into net.minecraft.class_26
+[23:05:35] [Server thread/INFO]: Mixing ChunkMapMixin from adjustablemobspawning.mixins.json into net.minecraft.class_3898
+[23:05:35] [Server thread/INFO]: Mixing ChunkMapMixin from chunkloadingblock.mixins.json into net.minecraft.class_3898
+[23:05:35] [Server thread/INFO]: Mixing ServerChunkLoadingManagerMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_3898
+[23:05:35] [Server thread/INFO]: Mixing accessor.ServerChunkLoadingManagerAccessor from fabric-networking-api-v1.mixins.json into net.minecraft.class_3898
+[23:05:35] [Server thread/INFO]: Mixing ChunkHolderMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_3193
+[23:05:35] [Server thread/INFO]: Mixing ChunkGeneratingMixin from fabric-lifecycle-events-v1.mixins.json into net.minecraft.class_9310
+[23:05:35] [Server thread/INFO]: Mixing NoiseConfigMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_7138
+[23:05:35] [Server thread/INFO]: Mixing MultiNoiseUtilMultiNoiseSamplerMixin from fabric-biome-api-v1.mixins.json into net.minecraft.class_6544$class_6552
+[23:05:36] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:05:36] [Server thread/INFO]: Mixing ChunkSerializerMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2852
+[23:05:36] [Server thread/INFO]: Mixing ChunkSerializerMixin from fabric-registry-sync-v0.mixins.json into net.minecraft.class_2852
+[23:05:36] [Server thread/INFO]: Mixing WrapperProtoChunkMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_2821
+[23:05:36] [Server thread/INFO]: Mixing ChunkSectionMixin from fabric-block-api-v1.mixins.json into net.minecraft.class_2826
+[23:05:36] [Server thread/INFO]: Mixing ChunkSectionBlockStateCounterMixin from fabric-block-api-v1.mixins.json into net.minecraft.class_2826$class_6869
+[23:05:36] [Worker-Main-6/INFO]: Mixing server.LanguageMixin from fabric-resource-loader-v0.mixins.json into net.minecraft.class_2477
+[23:05:36] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[23:05:36] [Server thread/INFO]: Mixing LandPathNodeMakerMixin from fabric-content-registries-v0.mixins.json into net.minecraft.class_14
+[23:05:36] [Server thread/INFO]: Time elapsed: 335 ms
+[23:05:36] [Server thread/INFO]: Done (0.771s)! For help, type "help"
+[23:05:36] [Server thread/INFO]: Starting remote control listener
+[23:05:36] [Server thread/INFO]: Thread RCON Listener started
+[23:05:36] [Server thread/INFO]: RCON running on 127.0.0.1:25677
+[23:05:36] [Server thread/INFO]: Mixing NaturalSpawnerMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1948
+[23:05:36] [Server thread/INFO]: Mixing NaturalSpawnerMixin from chunkloadingblock.mixins.json into net.minecraft.class_1948
+[23:05:36] [Server thread/INFO]: Mixing accessor.EntityTrackerAccessor from fabric-networking-api-v1.mixins.json into net.minecraft.class_3898$class_3208
+[23:05:36] [Server thread/INFO]: Mixing EntityTrackerEntryMixin from fabric-data-attachment-api-v1.mixins.json into net.minecraft.class_3231
+[23:05:36] [Server thread/INFO]: Mixing EntityTrackerEntryMixin from fabric-networking-api-v1.mixins.json into net.minecraft.class_3231

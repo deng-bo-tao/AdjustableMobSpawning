@@ -18,7 +18,7 @@ public final class NativeBridge {
     public static final int ABI_VERSION = 10000;
 
     private static final String RESOURCE = "/native/windows-x86_64/adjustable_mob_spawning_core.dll";
-    private static final String DLL_VERSION = "1.2.1";
+    private static final String DLL_VERSION = "1.2.2";
 
     private static boolean attempted;
     private static volatile boolean loaded;

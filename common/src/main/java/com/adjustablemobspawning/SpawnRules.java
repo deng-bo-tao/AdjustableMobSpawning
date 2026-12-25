@@ -48,23 +48,6 @@ public final class SpawnRules {
         return NativeBridge.spawnAttempts(c.spawnRate, ThreadLocalRandom.current().nextDouble());
     }
 
-    /**
-     * Returns the (possibly adjusted) MobCategory.getMaxInstancesPerChunk().
-     *
-     * <p>For MONSTER the base value is replaced by maxMonstersPerPlayer
-     * (vanilla 70). SpawnState then computes the level cap as
-     * base * spawnableChunkCount / 289; because spawnableChunkCount is derived
-     * from the chunks around online players, the total monster cap scales with
-     * the number of players, just like the vanilla cap does.</p>
-     */
-    public static int adjustMobCap(MobCategory category, int baseCap) {
-        SpawnConfig c = SpawnConfig.get();
-        if (!c.enabled) {
-            return baseCap;
-        }
-        return category == MobCategory.MONSTER ? c.maxMonstersPerPlayer : baseCap;
-    }
-
     /** Returns true when a vanilla-close-enough chunk is still within the configured range. */
     public static boolean withinConfiguredRange(double distanceSquared) {
         SpawnConfig c = SpawnConfig.get();

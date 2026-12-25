@@ -4,7 +4,7 @@
 
 **Mod ID：** `adjustablemobspawning`  
 **作者：** deng-bo-tao  
-**版本：** 1.2.1  
+**版本：** 1.2.2  
 **协议：** MIT  
 **创建：** 2026-12-25  
 **GitHub：** https://github.com/deng-bo-tao/AdjustableMobSpawning
@@ -19,10 +19,10 @@
 
 | 平台 | 文件（`release/`） | 测试环境 |
 |---|---|---|
-| Fabric 1.21.1 | `adjustablemobspawning-fabric-1.21.1-1.2.1.jar` | Fabric Loader 0.16.9；Minecraft 1.21.1 |
-| Fabric 1.20.1 | `adjustablemobspawning-fabric-1.20.1-1.2.1.jar` | Fabric Loader 0.16.9；Minecraft 1.20.1 |
-| NeoForge 1.21.1 | `adjustablemobspawning-neoforge-1.21.1-1.2.1.jar` | NeoForge 21.1.268；Minecraft 1.21.1 |
-| NeoForge 1.20.1 | `adjustablemobspawning-neoforge-1.20.1-1.2.1.jar` | NeoForge 47.1.106（FML 47.2.2）；Minecraft 1.20.1 |
+| Fabric 1.21.1 | `adjustablemobspawning-fabric-1.21.1-1.2.2.jar` | Fabric Loader 0.16.9；Minecraft 1.21.1 |
+| Fabric 1.20.1 | `adjustablemobspawning-fabric-1.20.1-1.2.2.jar` | Fabric Loader 0.16.9；Minecraft 1.20.1 |
+| NeoForge 1.21.1 | `adjustablemobspawning-neoforge-1.21.1-1.2.2.jar` | NeoForge 21.1.268；Minecraft 1.21.1 |
+| NeoForge 1.20.1 | `adjustablemobspawning-neoforge-1.20.1-1.2.2.jar` | NeoForge 47.1.106（FML 47.2.2）；Minecraft 1.20.1 |
 
 四个 jar 均内置 Windows x64 原生库；其他平台会自动回退到等价 Java 实现（见“实现说明”）。
 
@@ -96,16 +96,16 @@ JSON 文件示例：
 | `nativeScaleSpawnCount(base, multiplier)` | `scale_spawn_count` | 缩放每次刷怪批次的群体数量（min/max、max cluster）；0 返回 0，正倍率至少保留 1 |
 | `nativeInRange(distanceSquared, rangeBlocks)` | `in_range` | 判断区块到玩家的距离是否在配置范围内 |
 
-`NativeBridge` 会把 jar 内的 DLL 解压到 `config/adjustablemobspawning/native/adjustable_mob_spawning_core-1.2.1.dll` 并 `System.load`；如果不在 Windows x64、DLL 缺失或加载失败，会自动使用 Java 中的等价镜像逻辑并记录原因。实测日志显示 `rustCoreLoaded=true (loaded)`。
+`NativeBridge` 会把 jar 内的 DLL 解压到 `config/adjustablemobspawning/native/adjustable_mob_spawning_core-1.2.2.dll` 并 `System.load`；如果不在 Windows x64、DLL 缺失或加载失败，会自动使用 Java 中的等价镜像逻辑并记录原因。实测日志显示 `rustCoreLoaded=true (loaded)`。
 
 ### Java 接入（Mixin）
 
 | Mixin | 目标 | 作用 |
 |---|---|---|
-| `NaturalSpawnerMixin` | `NaturalSpawner.spawnForChunk` | `@Redirect` 原版对 `spawnCategoryForChunk` 的调用，按 Rust 决定的尝试次数重复调用（效率） |
+| `NaturalSpawnerMixin` | `NaturalSpawner.spawnCategoryForChunk` | `@Redirect` 其内部的 `spawnCategoryForPosition` 调用，按配置的尝试次数重复执行（效率）。不再与 Carpet 在 `spawnForChunk → spawnCategoryForChunk` 上的重定向冲突；注入使用 `require=0` 以便在极端冲突时只跳过该项而不崩服 |
 | `NaturalSpawnerMixin` | `NaturalSpawner.mobsAt` | `@Inject(RETURN)` 过滤 `disabledMobs`、追加 `extraMobs` 的 `SpawnerData`（禁用/添加自定义生物） |
 | `NaturalSpawnerMixin` | `NaturalSpawner.getRandomSpawnMobAt` / `canSpawnMobAt` | 选中候选后按 `spawnCountMultiplier` 生成缩放后的 `SpawnerData`；`canSpawnMobAt` 放行这些缩放副本，后续生成位置/规则检查仍照常执行（每次刷新数量） |
-| `MobCategoryMixin` | `MobCategory.getMaxInstancesPerChunk` | MONSTER 使用 `maxMonstersPerPlayer` 作为基础值（最大怪物数量，按玩家数缩放）；其他类别保持原版 |
+| `MobCategoryMixin` | `MobCategory.getMaxInstancesPerChunk` | 在 HEAD（priority 2000）为 MONSTER 返回 `maxMonstersPerPlayer`（最大怪物数量，按玩家数缩放）；其他类别不做处理，因此 Carpet 的 mobcap 规则在非 MONSTER 类别上仍可生效 |
 | `MobMixin` | `Mob.getMaxSpawnClusterSize` | 按 `spawnCountMultiplier` 缩放单次刷怪调用的总数上限（原版默认 4），让放大的群数量真正生效 |
 | `ChunkMapMixin` | `ChunkMap.playerIsCloseEnoughForSpawning` | 范围小于 128 时，把超出范围的“足够近”结果改为 false（范围） |
 
@@ -119,6 +119,7 @@ NeoForge 1.20.1 在运行时使用 SRG 方法名，因此该构建带有手写�
 - 刷新范围只支持比原版 128 格小（最小有效范围 24–128）；不会把自然刷怪扩展到 128 格以外。
 - 添加的自定义生物会被放进其 `MobCategory` 的候选列表，因而可能出现在本来不会自然生成它的群系/维度；它仍需通过自身 `SpawnPlacements`/碰撞/群系等检查；群系没有该类别候选时也可能生成。
 - 刷新效率控制的是尝试次数；每次刷新数量由 `spawnCountMultiplier` 单独控制。效率 > 1 会在同一区块 tick 内多次尝试，可能超过原版单次尝试上限，请按需组合设置。
+- 与 Carpet 共存时：效率倍率在内层重定向后与 Carpet 的 `spawnMultipleTimes` 叠加，不再互相取消；`maxMonstersPerPlayer` 在 MONSTER 上限入口优先接管（Carpet 的 `mobcapExponent` 对 MONSTER 不再生效），其他类别的 Carpet 上限规则照常。
 - `maxMonstersPerPlayer` 只统计/限制 `MobCategory.MONSTER`（原版定义的敌对怪物），不影响动物、鱼类等类别；它沿用原版 `SpawnState` 的计数方式，因此强制持久化（persistence required）的怪物与原版一样不计入上限。要恢复原版怪物上限请设为 `70`；设为 `0` 则禁止新的自然怪物生成。实际总上限按玩家数量和玩家附近的 `spawnableChunkCount` 增长，多玩家相距很远时接近各自上限之和。
 - `spawnCountMultiplier=0` 会让每次刷怪批次的群数量为 0（不会生成自然生物）；`maxMonstersPerPlayer=0` 也会禁止新的自然敌对怪物。`enabled=false` 则是完全保持原版。
 
@@ -132,6 +133,7 @@ NeoForge 1.20.1 在运行时使用 SRG 方法名，因此该构建带有手写�
   - Fabric 1.20.1、Fabric 1.21.1
   - NeoForge 1.20.1、NeoForge 1.21.1
   - 日志在 `docs/test-evidence/`；摘要与限制见 `docs/测试记录.md`。
+- **1.2.2 Carpet 兼容修复：** 旧版在同时安装 Carpet 时，双方都 `@Redirect` 了 `spawnForChunk → spawnCategoryForChunk`，Mixin 冲突跳过后触发 required 注入失败。1.2.2 已将刷新效率重定向移到 `spawnCategoryForChunk → spawnCategoryForPosition`，并把最大怪物数量改为 HEAD 优先接管；四个纯服务端回归通过。完整 Carpet+Connector 客户端环境未能在隔离服复现（Carpet 自身在纯服务端先报自己的 Mixin 错误），请在原整合包内确认修复效果。
 - **未完成的部分：** 没有玩家在线时的“刷怪数量/范围”实际对照基准，也没有自动化点击配置界面；验证覆盖了服务端启动、Mixin 应用、Rust 核心加载和 JNI 函数级结果，以及 Rust 单测和代码路径编译。
 
 ---
@@ -155,7 +157,7 @@ cargo build --release --manifest-path rust-core\Cargo.toml
 ```powershell
 cd platforms\fabric-1.21.1   # 或 platforms\fabric-1.20.1
 gradle --no-daemon build
-# 产物：build\libs\adjustablemobspawning-fabric-<mc>-1.2.1.jar
+# 产物：build\libs\adjustablemobspawning-fabric-<mc>-1.2.2.jar
 ```
 
 Mod Menu / Fabric API 通过 Maven 作为仅编译期依赖引入，不会打进成品 jar；`fabric.mod.json` 中 Mod Menu 仅为 `recommends`。源码通过 `srcDir` 引用 `common/src/main/java` 和 `common/src/main/resources`。

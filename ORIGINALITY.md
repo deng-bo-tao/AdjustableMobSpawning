@@ -3,7 +3,7 @@
 **Project / 项目：** 可调节的生物刷新（Adjustable Mob Spawning）  
 **Author / 作者：** deng-bo-tao  
 **Created / 创建：** 2026-12-25  
-**Version / 版本：** 1.2.1  
+**Version / 版本：** 1.2.2  
 **License / 协议：** MIT
 
 <img src="assets/adjustablemobspawning/icon.png" alt="Adjustable Mob Spawning portrait" width="140">

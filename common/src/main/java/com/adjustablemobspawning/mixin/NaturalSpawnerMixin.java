@@ -11,8 +11,8 @@ import net.minecraft.world.level.NaturalSpawner;
 import net.minecraft.world.level.StructureManager;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.MobSpawnSettings;
+import net.minecraft.world.level.chunk.ChunkAccess;
 import net.minecraft.world.level.chunk.ChunkGenerator;
-import net.minecraft.world.level.chunk.LevelChunk;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -24,24 +24,33 @@ import java.util.Optional;
 @Mixin(NaturalSpawner.class)
 public abstract class NaturalSpawnerMixin {
     /**
-     * Vanilla calls spawnCategoryForChunk once per category. Replace that call
-     * with N calls, where N comes from the Rust core and the configured spawn
-     * rate: rate 0 disables natural attempts, rate 2 doubles them, 1.5 gives
-     * one attempt plus a 50% chance of a second one.
+     * Vanilla's spawnCategoryForChunk calls spawnCategoryForPosition once.
+     * Replace that inner call with N calls, where N comes from the configured
+     * spawn rate: rate 0 disables natural attempts, rate 2 doubles them, 1.5
+     * gives one attempt plus a 50% chance of a second one.
+     *
+     * <p>The redirect deliberately targets the call inside
+     * spawnCategoryForChunk rather than the spawnCategoryForChunk call in
+     * spawnForChunk. Mods such as Carpet redirect the latter call to implement
+     * their own spawn-tries multiplier; conflicting redirectors on the same
+     * call site make Mixin skip one of them. Nested inside the chunk method,
+     * our multiplier composes with Carpet's spawn tries instead of fighting
+     * over the same injection point.</p>
      */
     @Redirect(
-            method = "spawnForChunk",
+            method = "spawnCategoryForChunk",
             at = @At(
                     value = "INVOKE",
-                    target = "Lnet/minecraft/world/level/NaturalSpawner;spawnCategoryForChunk(Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnPredicate;Lnet/minecraft/world/level/NaturalSpawner$AfterSpawnCallback;)V"
-            )
+                    target = "Lnet/minecraft/world/level/NaturalSpawner;spawnCategoryForPosition(Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/NaturalSpawner$SpawnPredicate;Lnet/minecraft/world/level/NaturalSpawner$AfterSpawnCallback;)V"
+            ),
+            require = 0
     )
-    private static void adjustable$spawnAttempts(MobCategory category, ServerLevel level, LevelChunk chunk,
+    private static void adjustable$spawnAttempts(MobCategory category, ServerLevel level, ChunkAccess chunk, BlockPos pos,
                                                  NaturalSpawner.SpawnPredicate predicate,
                                                  NaturalSpawner.AfterSpawnCallback callback) {
         int attempts = SpawnRules.spawnAttempts();
         for (int i = 0; i < attempts; i++) {
-            NaturalSpawner.spawnCategoryForChunk(category, level, chunk, predicate, callback);
+            NaturalSpawner.spawnCategoryForPosition(category, level, chunk, pos, predicate, callback);
         }
     }
 
