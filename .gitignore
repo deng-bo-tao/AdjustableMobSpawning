@@ -1,0 +1,14 @@
+# Gradle / Loom
+.gradle/
+**/build/
+platforms/*/libs/
+*.iml
+.idea/
+
+# Cargo target (built outside the tree in this project)
+rust-core/target/
+**/target/
+
+# OS / editor
+.DS_Store
+Thumbs.db

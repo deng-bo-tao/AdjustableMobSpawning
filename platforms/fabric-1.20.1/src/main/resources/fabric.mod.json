@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "adjustablemobspawning",
+  "version": "1.1.0",
+  "name": "可调节的生物刷新 (Adjustable Mob Spawning)",
+  "description": "Adjustable mob spawn efficiency, mob cap and spawn range; add or disable custom mobs through the mod menu. Rust native decision core.",
+  "authors": ["deng-bo-tao"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.adjustablemobspawning.fabric.AdjustableMobSpawningFabric"],
+    "modmenu": ["com.adjustablemobspawning.fabric.AdjustableMobSpawningModMenu"]
+  },
+  "mixins": ["adjustablemobspawning.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}

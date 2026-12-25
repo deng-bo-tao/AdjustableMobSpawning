@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.adjustablemobspawning.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "adjustablemobspawning.refmap.json",
+  "mixins": [
+    "ChunkMapMixin",
+    "MobCategoryMixin",
+    "NaturalSpawnerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

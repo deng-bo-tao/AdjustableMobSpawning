@@ -1,0 +1,12 @@
+loaded=true error=loaded
+attempts(0,0.1)=0
+attempts(0.5,0.49)=1
+attempts(0.5,0.5)=0
+attempts(1.5,0.2)=2
+attempts(2.0,0.99)=2
+cap(70,0.5)=35
+cap(70,2.0)=140
+cap(70,0.0)=0
+range(63.9^2,64)=true
+range(64.0^2,64)=false
+JNI_HARNESS_DONE

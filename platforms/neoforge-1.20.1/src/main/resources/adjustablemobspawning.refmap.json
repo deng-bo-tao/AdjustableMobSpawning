@@ -1,0 +1,30 @@
+{
+  "mappings": {
+    "com/adjustablemobspawning/mixin/ChunkMapMixin": {
+      "playerIsCloseEnoughForSpawning": "Lnet/minecraft/server/level/ChunkMap;m_183751_(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/level/ChunkPos;)Z"
+    },
+    "com/adjustablemobspawning/mixin/MobCategoryMixin": {
+      "getMaxInstancesPerChunk": "Lnet/minecraft/world/entity/MobCategory;m_21608_()I"
+    },
+    "com/adjustablemobspawning/mixin/NaturalSpawnerMixin": {
+      "Lnet/minecraft/world/level/NaturalSpawner;spawnCategoryForChunk(Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnPredicate;Lnet/minecraft/world/level/NaturalSpawner$AfterSpawnCallback;)V": "Lnet/minecraft/world/level/NaturalSpawner;m_47045_(Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnPredicate;Lnet/minecraft/world/level/NaturalSpawner$AfterSpawnCallback;)V",
+      "mobsAt": "Lnet/minecraft/world/level/NaturalSpawner;m_220443_(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/chunk/ChunkGenerator;Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Holder;)Lnet/minecraft/util/random/WeightedRandomList;",
+      "spawnForChunk": "Lnet/minecraft/world/level/NaturalSpawner;m_47029_(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnState;ZZZ)V"
+    }
+  },
+  "data": {
+    "named:srg": {
+      "com/adjustablemobspawning/mixin/ChunkMapMixin": {
+        "playerIsCloseEnoughForSpawning": "Lnet/minecraft/server/level/ChunkMap;m_183751_(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/level/ChunkPos;)Z"
+      },
+      "com/adjustablemobspawning/mixin/MobCategoryMixin": {
+        "getMaxInstancesPerChunk": "Lnet/minecraft/world/entity/MobCategory;m_21608_()I"
+      },
+      "com/adjustablemobspawning/mixin/NaturalSpawnerMixin": {
+        "Lnet/minecraft/world/level/NaturalSpawner;spawnCategoryForChunk(Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnPredicate;Lnet/minecraft/world/level/NaturalSpawner$AfterSpawnCallback;)V": "Lnet/minecraft/world/level/NaturalSpawner;m_47045_(Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnPredicate;Lnet/minecraft/world/level/NaturalSpawner$AfterSpawnCallback;)V",
+        "mobsAt": "Lnet/minecraft/world/level/NaturalSpawner;m_220443_(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/chunk/ChunkGenerator;Lnet/minecraft/world/entity/MobCategory;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Holder;)Lnet/minecraft/util/random/WeightedRandomList;",
+        "spawnForChunk": "Lnet/minecraft/world/level/NaturalSpawner;m_47029_(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/chunk/LevelChunk;Lnet/minecraft/world/level/NaturalSpawner$SpawnState;ZZZ)V"
+      }
+    }
+  }
+}

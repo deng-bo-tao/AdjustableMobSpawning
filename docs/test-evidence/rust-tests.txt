@@ -1,0 +1,19 @@
+
+running 4 tests
+test tests::attempts_are_clamped_and_reject_invalid_rates ... ok
+test tests::attempts_follow_vanilla_and_multipliers ... ok
+test tests::mob_cap_scaling ... ok
+test tests::range_test_matches_vanilla_square_check ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+[stderr]
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.04s
+     Running unittests src\lib.rs (E:\mc\adjustablemobspawning_target\debug\build\adjustable_mob_spawning_core/702aab5607a17565\out\adjustable_mob_spawning_core-702aab5607a17565.exe)
+   Doc-tests adjustable_mob_spawning_core

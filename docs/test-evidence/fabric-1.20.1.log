@@ -1,0 +1,63 @@
+[19:06:33] [main/INFO]: Loading Minecraft 1.20.1 with Fabric Loader 0.16.9
+[19:06:33] [main/WARN]: Warnings were found!
+ - 模组 '可调节的生物刷新 (Adjustable Mob Spawning)' (adjustablemobspawning) 1.1.0 建议安装 modmenu 的 任意版本，但没有安装它！
+	 - 为了最佳体验，您应该安装 modmenu 的 任意版本。
+[19:06:33] [main/INFO]: Loading 5 mods:
+	- adjustablemobspawning 1.1.0
+	- fabricloader 0.16.9
+	   \-- mixinextras 0.4.1
+	- java 21
+	- minecraft 1.20.1
+[19:06:33] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/mc/_ams_fabric1201_test/libraries/net/fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/sponge-mixin-0.15.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[19:06:33] [main/INFO]: Attempting to load Fernflower decompiler (Threaded mode)
+[19:06:33] [main/INFO]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[19:06:33] [main/WARN]: Compatibility level JAVA_17 specified by adjustablemobspawning.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[19:06:33] [main/INFO]: Compatibility level set to JAVA_17
+[19:06:33] [main/INFO]: Preparing mixins for MixinEnvironment[DEFAULT]
+[19:06:33] [main/INFO]: Selecting config adjustablemobspawning.mixins.json
+[19:06:33] [main/INFO]: Selecting config mixinextras.init.mixins.json
+[19:06:33] [main/INFO]: Preparing adjustablemobspawning.mixins.json (3)
+[19:06:33] [main/INFO]: Preparing mixinextras.init.mixins.json (0)
+[19:06:35] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[19:06:35] [main/INFO]: Mixing MobCategoryMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1311
+[19:06:37] [main/INFO]: [AdjustableMobSpawning] config=.\config\adjustablemobspawning.json rustCoreLoaded=true (loaded)
+[19:06:37] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[19:06:38] [main/INFO]: Loaded 7 recipes
+[19:06:38] [main/INFO]: Loaded 1271 advancements
+[19:06:38] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[19:06:38] [Server thread/INFO]: Loading properties
+[19:06:38] [Server thread/INFO]: Default game type: SURVIVAL
+[19:06:38] [Server thread/INFO]: Generating keypair
+[19:06:38] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25579
+[19:06:38] [Server thread/INFO]: Using default channel type
+[19:06:38] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:06:38] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:06:38] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:06:38] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:06:38] [Server thread/INFO]: Preparing level "world"
+[19:06:38] [Server thread/INFO]: Mixing ChunkMapMixin from adjustablemobspawning.mixins.json into net.minecraft.class_3898
+[19:06:39] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:06:40] [Worker-Main-5/INFO]: Preparing spawn area: 0%
+[19:06:40] [Worker-Main-23/INFO]: Preparing spawn area: 0%
+[19:06:40] [Worker-Main-23/INFO]: Preparing spawn area: 0%
+[19:06:40] [Worker-Main-18/INFO]: Preparing spawn area: 9%
+[19:06:41] [Server thread/INFO]: Time elapsed: 1860 ms
+[19:06:41] [Server thread/INFO]: Done (2.493s)! For help, type "help"
+[19:06:41] [Server thread/INFO]: Starting remote control listener
+[19:06:41] [Server thread/INFO]: Thread RCON Listener started
+[19:06:41] [Server thread/INFO]: RCON running on 127.0.0.1:25679
+[19:06:41] [Server thread/INFO]: Mixing NaturalSpawnerMixin from adjustablemobspawning.mixins.json into net.minecraft.class_1948
+[19:06:41] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[19:06:41] [Server thread/INFO]: [Rcon: Stopping the server]
+[19:06:41] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[19:06:41] [Server thread/INFO]: Stopping server
+[19:06:41] [Server thread/INFO]: Saving players
+[19:06:41] [Server thread/INFO]: Saving worlds
+[19:06:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[19:06:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[19:06:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[19:06:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:06:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:06:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:06:42] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19:06:42] [Server thread/INFO]: Thread RCON Listener stopped
